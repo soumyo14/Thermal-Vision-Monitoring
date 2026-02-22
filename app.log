@@ -1,0 +1,1500 @@
+12:02:19 |   7. car w=12 h=14 conf=0.21
+12:02:19 |   8. car w=16 h=17 conf=0.21
+12:02:19 | humans: frame=1047 in_frame=1 total=13 avg_5s=0.54
+12:02:19 | frame 1053: 11 detections
+12:02:19 |   1. car w=61 h=46 conf=0.81
+12:02:19 |   2. car w=44 h=42 conf=0.67
+12:02:19 |   3. car w=42 h=29 conf=0.52
+12:02:19 |   4. car w=25 h=25 conf=0.35
+12:02:19 |   5. car w=18 h=24 conf=0.33
+12:02:19 |   6. car w=14 h=13 conf=0.32
+12:02:19 |   7. car w=18 h=18 conf=0.30
+12:02:19 |   8. car w=16 h=19 conf=0.28
+12:02:19 |   9. car w=13 h=15 conf=0.27
+12:02:19 |   10. car w=23 h=23 conf=0.26
+12:02:19 |   11. car w=14 h=17 conf=0.23
+12:02:19 | humans: frame=1053 in_frame=0 total=13 avg_5s=0.54
+12:02:20 | frame 1059: 8 detections
+12:02:20 |   1. car w=69 h=52 conf=0.83
+12:02:20 |   2. car w=44 h=44 conf=0.58
+12:02:20 |   3. car w=58 h=50 conf=0.42
+12:02:20 |   4. car w=16 h=17 conf=0.28
+12:02:20 |   5. car w=17 h=17 conf=0.24
+12:02:20 |   6. car w=19 h=14 conf=0.24
+12:02:20 |   7. car w=34 h=26 conf=0.21
+12:02:20 |   8. car w=20 h=19 conf=0.21
+12:02:20 | humans: frame=1059 in_frame=0 total=13 avg_5s=0.54
+12:02:20 | frame 1068: 11 detections
+12:02:20 |   1. car w=80 h=60 conf=0.87
+12:02:20 |   2. car w=43 h=42 conf=0.55
+12:02:20 |   3. car w=45 h=32 conf=0.49
+12:02:20 |   4. car w=67 h=55 conf=0.37
+12:02:20 |   5. car w=17 h=18 conf=0.36
+12:02:20 |   6. car w=20 h=21 conf=0.32
+12:02:20 |   7. car w=25 h=21 conf=0.23
+12:02:20 |   8. car w=17 h=19 conf=0.22
+12:02:20 |   9. car w=24 h=25 conf=0.21
+12:02:20 |   10. car w=26 h=25 conf=0.21
+12:02:20 |   11. car w=14 h=17 conf=0.20
+12:02:20 | humans: frame=1068 in_frame=0 total=13 avg_5s=0.59
+12:02:23 | frame 1083: 13 detections
+12:02:23 |   1. car w=49 h=78 conf=0.78
+12:02:23 |   2. car w=72 h=63 conf=0.51
+12:02:23 |   3. car w=18 h=17 conf=0.43
+12:02:23 |   4. car w=26 h=27 conf=0.43
+12:02:23 |   5. car w=21 h=24 conf=0.42
+12:02:23 |   6. car w=23 h=21 conf=0.41
+12:02:23 |   7. car w=23 h=29 conf=0.32
+12:02:23 |   8. car w=51 h=48 conf=0.30
+12:02:23 |   9. truck w=42 h=41 conf=0.27
+12:02:23 |   10. car w=33 h=34 conf=0.27
+12:02:23 |   11. car w=29 h=44 conf=0.27
+12:02:23 |   12. car w=15 h=19 conf=0.26
+12:02:23 |   13. car w=42 h=41 conf=0.25
+12:02:23 | humans: frame=1083 in_frame=0 total=13 avg_5s=0.70
+12:02:23 | frame 1161: 8 detections
+12:02:23 |   1. car w=140 h=102 conf=0.84
+12:02:23 |   2. car w=44 h=41 conf=0.65
+12:02:23 |   3. car w=24 h=24 conf=0.40
+12:02:23 |   4. car w=16 h=47 conf=0.38
+12:02:23 |   5. car w=14 h=34 conf=0.37
+12:02:23 |   6. car w=30 h=44 conf=0.32
+12:02:23 |   7. car w=19 h=24 conf=0.22
+12:02:23 |   8. car w=14 h=20 conf=0.21
+12:02:23 | humans: frame=1161 in_frame=0 total=13 avg_5s=0.40
+12:02:23 | frame 1170: 9 detections
+12:02:23 |   1. car w=137 h=99 conf=0.88
+12:02:23 |   2. car w=41 h=39 conf=0.74
+12:02:23 |   3. car w=38 h=57 conf=0.48
+12:02:23 |   4. car w=34 h=30 conf=0.44
+12:02:23 |   5. car w=19 h=25 conf=0.31
+12:02:23 |   6. car w=19 h=25 conf=0.24
+12:02:23 |   7. car w=38 h=27 conf=0.23
+12:02:23 |   8. car w=17 h=19 conf=0.23
+12:02:23 |   9. car w=18 h=25 conf=0.21
+12:02:23 | humans: frame=1170 in_frame=0 total=13 avg_5s=0.36
+12:02:23 | frame 1176: 7 detections
+12:02:23 |   1. car w=137 h=97 conf=0.83
+12:02:23 |   2. car w=28 h=57 conf=0.61
+12:02:23 |   3. car w=45 h=47 conf=0.54
+12:02:23 |   4. car w=31 h=23 conf=0.43
+12:02:23 |   5. car w=23 h=24 conf=0.32
+12:02:23 |   6. car w=40 h=39 conf=0.31
+12:02:23 |   7. car w=17 h=19 conf=0.24
+12:02:23 | humans: frame=1176 in_frame=0 total=13 avg_5s=0.36
+12:02:24 | frame 1182: 7 detections
+12:02:24 |   1. car w=134 h=102 conf=0.84
+12:02:24 |   2. car w=48 h=54 conf=0.77
+12:02:24 |   3. car w=41 h=39 conf=0.58
+12:02:24 |   4. car w=47 h=42 conf=0.50
+12:02:24 |   5. car w=39 h=40 conf=0.37
+12:02:24 |   6. car w=44 h=29 conf=0.23
+12:02:24 |   7. car w=24 h=22 conf=0.23
+12:02:24 | humans: frame=1182 in_frame=0 total=13 avg_5s=0.18
+12:02:24 | frame 1188: 7 detections
+12:02:24 |   1. car w=131 h=99 conf=0.83
+12:02:24 |   2. car w=35 h=59 conf=0.69
+12:02:24 |   3. car w=50 h=48 conf=0.69
+12:02:24 |   4. car w=39 h=39 conf=0.59
+12:02:24 |   5. car w=35 h=33 conf=0.35
+12:02:24 |   6. car w=26 h=19 conf=0.22
+12:02:24 |   7. car w=20 h=22 conf=0.22
+12:02:24 | humans: frame=1188 in_frame=0 total=13 avg_5s=0.18
+12:02:24 | frame 1194: 10 detections
+12:02:24 |   1. car w=131 h=94 conf=0.77
+12:02:24 |   2. car w=41 h=40 conf=0.53
+12:02:24 |   3. car w=57 h=53 conf=0.43
+12:02:24 |   4. car w=22 h=14 conf=0.38
+12:02:24 |   5. car w=35 h=23 conf=0.37
+12:02:24 |   6. car w=17 h=54 conf=0.33
+12:02:24 |   7. car w=48 h=59 conf=0.29
+12:02:24 |   8. car w=38 h=42 conf=0.22
+12:02:24 |   9. car w=16 h=17 conf=0.22
+12:02:24 |   10. car w=19 h=22 conf=0.21
+12:02:24 | humans: frame=1194 in_frame=0 total=13 avg_5s=0.09
+12:02:24 | ALERT | ID-03 | sudden disappearance | possible occlusion
+12:02:24 | frame 1200: 11 detections
+12:02:24 |   1. car w=131 h=99 conf=0.82
+12:02:24 |   2. car w=40 h=57 conf=0.81
+12:02:24 |   3. car w=58 h=54 conf=0.70
+12:02:24 |   4. car w=32 h=40 conf=0.55
+12:02:24 |   5. car w=35 h=22 conf=0.50
+12:02:24 |   6. car w=39 h=38 conf=0.35
+12:02:24 |   7. car w=25 h=19 conf=0.31
+12:02:24 |   8. car w=31 h=18 conf=0.31
+12:02:24 |   9. car w=21 h=14 conf=0.25
+12:02:24 |   10. car w=18 h=18 conf=0.24
+12:02:24 |   11. car w=15 h=14 conf=0.20
+12:02:24 | humans: frame=1200 in_frame=0 total=13 avg_5s=0.00
+12:02:24 | frame 1206: 14 detections
+12:02:24 |   1. car w=130 h=105 conf=0.74
+12:02:24 |   2. car w=65 h=62 conf=0.65
+12:02:24 |   3. car w=25 h=57 conf=0.63
+12:02:24 |   4. car w=47 h=53 conf=0.49
+12:02:24 |   5. car w=26 h=37 conf=0.45
+12:02:24 |   6. car w=39 h=46 conf=0.34
+12:02:24 |   7. car w=29 h=17 conf=0.32
+12:02:24 |   8. car w=31 h=37 conf=0.29
+12:02:24 |   9. car w=24 h=19 conf=0.28
+12:02:24 |   10. car w=16 h=20 conf=0.25
+12:02:24 |   11. car w=16 h=18 conf=0.25
+12:02:24 |   12. car w=17 h=17 conf=0.23
+12:02:24 |   13. person w=20 h=33 conf=0.22
+12:02:24 |   14. car w=20 h=21 conf=0.20
+12:02:24 | humans: frame=1206 in_frame=1 total=14 avg_5s=0.09
+12:02:25 | ALERT | ID-02 | sudden disappearance | possible occlusion
+12:02:25 | frame 1212: 9 detections
+12:02:25 |   1. car w=127 h=99 conf=0.83
+12:02:25 |   2. car w=45 h=53 conf=0.60
+12:02:25 |   3. car w=39 h=67 conf=0.40
+12:02:25 |   4. car w=33 h=19 conf=0.39
+12:02:25 |   5. car w=58 h=66 conf=0.39
+12:02:25 |   6. car w=21 h=21 conf=0.34
+12:02:25 |   7. car w=29 h=19 conf=0.23
+12:02:25 |   8. car w=26 h=46 conf=0.21
+12:02:25 |   9. car w=39 h=39 conf=0.21
+12:02:25 | humans: frame=1212 in_frame=0 total=14 avg_5s=0.08
+12:02:25 | frame 1218: 6 detections
+12:02:25 |   1. car w=124 h=101 conf=0.83
+12:02:25 |   2. car w=56 h=54 conf=0.79
+12:02:25 |   3. car w=46 h=72 conf=0.73
+12:02:25 |   4. car w=34 h=19 conf=0.45
+12:02:25 |   5. car w=39 h=41 conf=0.38
+12:02:25 |   6. car w=31 h=22 conf=0.23
+12:02:25 | humans: frame=1218 in_frame=0 total=14 avg_5s=0.08
+12:02:25 | frame 1224: 7 detections
+12:02:25 |   1. car w=122 h=98 conf=0.82
+12:02:25 |   2. car w=68 h=59 conf=0.76
+12:02:25 |   3. car w=32 h=70 conf=0.72
+12:02:25 |   4. car w=35 h=43 conf=0.46
+12:02:25 |   5. car w=36 h=22 conf=0.43
+12:02:25 |   6. bus w=36 h=87 conf=0.31
+12:02:25 |   7. car w=41 h=44 conf=0.30
+12:02:25 | humans: frame=1224 in_frame=0 total=14 avg_5s=0.08
+12:02:25 | ALERT | ID-01 | sudden disappearance | possible occlusion
+12:02:25 | frame 1230: 7 detections
+12:02:25 |   1. car w=58 h=67 conf=0.85
+12:02:25 |   2. car w=121 h=101 conf=0.84
+12:02:25 |   3. car w=50 h=47 conf=0.75
+12:02:25 |   4. car w=39 h=36 conf=0.45
+12:02:25 |   5. bus w=33 h=85 conf=0.31
+12:02:25 |   6. car w=44 h=23 conf=0.23
+12:02:25 |   7. car w=60 h=31 conf=0.20
+12:02:25 | humans: frame=1230 in_frame=0 total=14 avg_5s=0.08
+12:02:26 | frame 1239: 6 detections
+12:02:26 |   1. car w=65 h=55 conf=0.79
+12:02:26 |   2. car w=33 h=71 conf=0.77
+12:02:26 |   3. car w=124 h=108 conf=0.74
+12:02:26 |   4. car w=44 h=43 conf=0.52
+12:02:26 |   5. car w=47 h=69 conf=0.38
+12:02:26 |   6. bus w=32 h=79 conf=0.21
+12:02:26 | humans: frame=1239 in_frame=0 total=14 avg_5s=0.07
+12:02:26 | frame 1248: 15 detections
+12:02:26 |   1. car w=59 h=65 conf=0.83
+12:02:26 |   2. car w=117 h=93 conf=0.79
+12:02:26 |   3. car w=60 h=51 conf=0.69
+12:02:26 |   4. car w=27 h=41 conf=0.46
+12:02:26 |   5. car w=43 h=54 conf=0.34
+12:02:26 |   6. car w=24 h=18 conf=0.31
+12:02:26 |   7. car w=27 h=44 conf=0.30
+12:02:26 |   8. car w=28 h=35 conf=0.29
+12:02:26 |   9. car w=37 h=39 conf=0.28
+12:02:26 |   10. car w=24 h=23 conf=0.28
+12:02:26 |   11. car w=35 h=44 conf=0.27
+12:02:26 |   12. car w=22 h=17 conf=0.25
+12:02:26 |   13. car w=24 h=22 conf=0.23
+12:02:26 |   14. car w=31 h=41 conf=0.22
+12:02:26 |   15. car w=18 h=18 conf=0.22
+12:02:26 | humans: frame=1248 in_frame=0 total=14 avg_5s=0.07
+12:02:26 | frame 1254: 8 detections
+12:02:26 |   1. car w=118 h=91 conf=0.85
+12:02:26 |   2. car w=69 h=56 conf=0.82
+12:02:26 |   3. car w=44 h=68 conf=0.76
+12:02:26 |   4. car w=50 h=38 conf=0.60
+12:02:26 |   5. car w=40 h=43 conf=0.56
+12:02:26 |   6. car w=42 h=41 conf=0.31
+12:02:26 |   7. car w=23 h=19 conf=0.21
+12:02:26 |   8. car w=24 h=21 conf=0.21
+12:02:26 | humans: frame=1254 in_frame=0 total=14 avg_5s=0.06
+12:02:26 | frame 1260: 10 detections
+12:02:26 |   1. car w=121 h=94 conf=0.87
+12:02:26 |   2. car w=65 h=63 conf=0.82
+12:02:26 |   3. car w=57 h=40 conf=0.75
+12:02:26 |   4. car w=49 h=49 conf=0.69
+12:02:26 |   5. car w=47 h=56 conf=0.67
+12:02:26 |   6. car w=26 h=33 conf=0.48
+12:02:26 |   7. car w=22 h=15 conf=0.43
+12:02:26 |   8. car w=25 h=55 conf=0.42
+12:02:26 |   9. car w=26 h=22 conf=0.36
+12:02:26 |   10. car w=22 h=23 conf=0.24
+12:02:26 | humans: frame=1260 in_frame=0 total=14 avg_5s=0.06
+12:02:26 | frame 1266: 7 detections
+12:02:26 |   1. car w=120 h=94 conf=0.85
+12:02:26 |   2. car w=50 h=72 conf=0.84
+12:02:26 |   3. car w=48 h=52 conf=0.77
+12:02:26 |   4. car w=57 h=42 conf=0.76
+12:02:26 |   5. car w=30 h=34 conf=0.56
+12:02:26 |   6. car w=46 h=54 conf=0.33
+12:02:26 |   7. car w=22 h=15 conf=0.24
+12:02:26 | humans: frame=1266 in_frame=0 total=14 avg_5s=0.06
+12:02:27 | frame 1272: 14 detections
+12:02:27 |   1. car w=121 h=93 conf=0.88
+12:02:27 |   2. car w=60 h=58 conf=0.82
+12:02:27 |   3. car w=60 h=49 conf=0.80
+12:02:27 |   4. car w=33 h=72 conf=0.69
+12:02:27 |   5. car w=30 h=26 conf=0.50
+12:02:27 |   6. car w=25 h=37 conf=0.46
+12:02:27 |   7. car w=36 h=37 conf=0.34
+12:02:27 |   8. car w=15 h=38 conf=0.33
+12:02:27 |   9. car w=21 h=31 conf=0.32
+12:02:27 |   10. car w=41 h=49 conf=0.31
+12:02:27 |   11. car w=18 h=39 conf=0.29
+12:02:27 |   12. car w=17 h=16 conf=0.24
+12:02:27 |   13. car w=26 h=38 conf=0.22
+12:02:27 |   14. car w=21 h=15 conf=0.20
+12:02:27 | humans: frame=1272 in_frame=0 total=14 avg_5s=0.05
+12:02:27 | frame 1278: 11 detections
+12:02:27 |   1. car w=119 h=92 conf=0.87
+12:02:27 |   2. car w=50 h=67 conf=0.84
+12:02:27 |   3. car w=71 h=54 conf=0.81
+12:02:27 |   4. car w=26 h=40 conf=0.52
+12:02:27 |   5. car w=32 h=29 conf=0.48
+12:02:27 |   6. car w=18 h=33 conf=0.38
+12:02:27 |   7. car w=45 h=53 conf=0.38
+12:02:27 |   8. car w=35 h=38 conf=0.31
+12:02:27 |   9. car w=19 h=19 conf=0.30
+12:02:27 |   10. car w=17 h=40 conf=0.24
+12:02:27 |   11. car w=18 h=13 conf=0.22
+12:02:27 | humans: frame=1278 in_frame=0 total=14 avg_5s=0.05
+12:02:27 | frame 1284: 14 detections
+12:02:27 |   1. car w=35 h=75 conf=0.83
+12:02:27 |   2. car w=124 h=112 conf=0.83
+12:02:27 |   3. car w=37 h=34 conf=0.82
+12:02:27 |   4. car w=57 h=58 conf=0.79
+12:02:27 |   5. car w=25 h=44 conf=0.58
+12:02:27 |   6. car w=52 h=61 conf=0.56
+12:02:27 |   7. car w=18 h=36 conf=0.55
+12:02:27 |   8. car w=26 h=49 conf=0.43
+12:02:27 |   9. car w=27 h=20 conf=0.42
+12:02:27 |   10. car w=23 h=20 conf=0.37
+12:02:27 |   11. car w=38 h=46 conf=0.35
+12:02:27 |   12. car w=38 h=38 conf=0.31
+12:02:27 |   13. car w=32 h=47 conf=0.28
+12:02:27 |   14. car w=18 h=15 conf=0.24
+12:02:27 | humans: frame=1284 in_frame=0 total=14 avg_5s=0.05
+12:02:27 | frame 1290: 13 detections
+12:02:27 |   1. car w=55 h=65 conf=0.84
+12:02:27 |   2. car w=122 h=93 conf=0.80
+12:02:27 |   3. car w=37 h=34 conf=0.70
+12:02:27 |   4. car w=19 h=20 conf=0.63
+12:02:27 |   5. car w=28 h=23 conf=0.51
+12:02:27 |   6. car w=38 h=49 conf=0.46
+12:02:27 |   7. car w=44 h=41 conf=0.45
+12:02:27 |   8. car w=28 h=50 conf=0.44
+12:02:27 |   9. car w=16 h=61 conf=0.44
+12:02:27 |   10. car w=30 h=26 conf=0.43
+12:02:27 |   11. car w=21 h=40 conf=0.40
+12:02:27 |   12. car w=24 h=29 conf=0.34
+12:02:27 |   13. car w=46 h=39 conf=0.20
+12:02:27 | humans: frame=1290 in_frame=0 total=14 avg_5s=0.05
+12:02:27 | frame 1296: 12 detections
+12:02:27 |   1. car w=123 h=108 conf=0.82
+12:02:27 |   2. car w=45 h=45 conf=0.76
+12:02:27 |   3. car w=40 h=71 conf=0.70
+12:02:27 |   4. car w=38 h=36 conf=0.69
+12:02:27 |   5. car w=65 h=56 conf=0.60
+12:02:27 |   6. car w=21 h=20 conf=0.57
+12:02:27 |   7. car w=28 h=26 conf=0.41
+12:02:27 |   8. car w=25 h=32 conf=0.27
+12:02:27 |   9. car w=31 h=45 conf=0.24
+12:02:27 |   10. car w=21 h=71 conf=0.23
+12:02:27 |   11. car w=32 h=31 conf=0.22
+12:02:27 |   12. car w=36 h=55 conf=0.21
+12:02:27 | humans: frame=1296 in_frame=0 total=14 avg_5s=0.04
+12:02:28 | frame 1302: 11 detections
+12:02:28 |   1. car w=121 h=94 conf=0.80
+12:02:28 |   2. car w=63 h=63 conf=0.79
+12:02:28 |   3. car w=43 h=40 conf=0.76
+12:02:28 |   4. car w=49 h=48 conf=0.70
+12:02:28 |   5. car w=26 h=20 conf=0.66
+12:02:28 |   6. car w=20 h=62 conf=0.63
+12:02:28 |   7. car w=29 h=28 conf=0.40
+12:02:28 |   8. car w=24 h=37 conf=0.38
+12:02:28 |   9. car w=28 h=24 conf=0.35
+12:02:28 |   10. car w=42 h=34 conf=0.30
+12:02:28 |   11. car w=34 h=30 conf=0.24
+12:02:28 | humans: frame=1302 in_frame=0 total=14 avg_5s=0.04
+12:02:28 | frame 1308: 12 detections
+12:02:28 |   1. car w=50 h=53 conf=0.79
+12:02:28 |   2. car w=50 h=70 conf=0.77
+12:02:28 |   3. car w=121 h=100 conf=0.77
+12:02:28 |   4. car w=46 h=43 conf=0.73
+12:02:28 |   5. car w=27 h=21 conf=0.65
+12:02:28 |   6. car w=33 h=29 conf=0.51
+12:02:28 |   7. car w=27 h=41 conf=0.33
+12:02:28 |   8. car w=62 h=43 conf=0.26
+12:02:28 |   9. car w=25 h=27 conf=0.26
+12:02:28 |   10. car w=18 h=33 conf=0.25
+12:02:28 |   11. car w=24 h=33 conf=0.23
+12:02:28 |   12. car w=25 h=28 conf=0.22
+12:02:28 | humans: frame=1308 in_frame=0 total=14 avg_5s=0.04
+12:02:28 | frame 1314: 12 detections
+12:02:28 |   1. car w=64 h=58 conf=0.85
+12:02:28 |   2. car w=59 h=46 conf=0.79
+12:02:28 |   3. car w=131 h=112 conf=0.77
+12:02:28 |   4. car w=28 h=65 conf=0.71
+12:02:28 |   5. car w=31 h=21 conf=0.70
+12:02:28 |   6. car w=34 h=30 conf=0.64
+12:02:28 |   7. car w=20 h=36 conf=0.43
+12:02:28 |   8. car w=26 h=29 conf=0.33
+12:02:28 |   9. car w=29 h=26 conf=0.33
+12:02:28 |   10. car w=34 h=38 conf=0.29
+12:02:28 |   11. car w=24 h=39 conf=0.21
+12:02:28 |   12. car w=48 h=33 conf=0.20
+12:02:28 | humans: frame=1314 in_frame=0 total=14 avg_5s=0.04
+12:02:28 | frame 1320: 9 detections
+12:02:28 |   1. car w=67 h=50 conf=0.83
+12:02:28 |   2. car w=132 h=118 conf=0.73
+12:02:28 |   3. car w=36 h=31 conf=0.72
+12:02:28 |   4. car w=52 h=66 conf=0.48
+12:02:28 |   5. car w=32 h=65 conf=0.45
+12:02:28 |   6. car w=29 h=23 conf=0.43
+12:02:28 |   7. car w=39 h=30 conf=0.40
+12:02:28 |   8. car w=39 h=40 conf=0.40
+12:02:28 |   9. car w=18 h=38 conf=0.29
+12:02:28 | humans: frame=1320 in_frame=0 total=14 avg_5s=0.04
+12:02:28 | frame 1326: 8 detections
+12:02:28 |   1. car w=77 h=55 conf=0.81
+12:02:28 |   2. car w=130 h=105 conf=0.77
+12:02:28 |   3. car w=36 h=76 conf=0.69
+12:02:28 |   4. car w=40 h=34 conf=0.65
+12:02:28 |   5. car w=43 h=43 conf=0.60
+12:02:28 |   6. car w=46 h=33 conf=0.28
+12:02:28 |   7. car w=23 h=23 conf=0.27
+12:02:28 |   8. car w=27 h=35 conf=0.21
+12:02:28 | humans: frame=1326 in_frame=0 total=14 avg_5s=0.04
+12:02:29 | frame 1332: 11 detections
+12:02:29 |   1. car w=130 h=103 conf=0.81
+12:02:29 |   2. car w=48 h=46 conf=0.76
+12:02:29 |   3. car w=79 h=62 conf=0.74
+12:02:29 |   4. car w=44 h=36 conf=0.69
+12:02:29 |   5. car w=43 h=31 conf=0.61
+12:02:29 |   6. car w=35 h=29 conf=0.59
+12:02:29 |   7. car w=29 h=25 conf=0.58
+12:02:29 |   8. car w=17 h=57 conf=0.55
+12:02:29 |   9. car w=37 h=54 conf=0.39
+12:02:29 |   10. car w=25 h=37 conf=0.32
+12:02:29 |   11. car w=25 h=21 conf=0.24
+12:02:29 | humans: frame=1332 in_frame=0 total=14 avg_5s=0.04
+12:02:29 | frame 1338: 10 detections
+12:02:29 |   1. car w=130 h=102 conf=0.84
+12:02:29 |   2. car w=49 h=39 conf=0.82
+12:02:29 |   3. car w=53 h=50 conf=0.81
+12:02:29 |   4. car w=69 h=69 conf=0.79
+12:02:29 |   5. car w=32 h=26 conf=0.53
+12:02:29 |   6. car w=47 h=32 conf=0.51
+12:02:29 |   7. car w=38 h=30 conf=0.49
+12:02:29 |   8. car w=24 h=34 conf=0.45
+12:02:29 |   9. car w=18 h=18 conf=0.25
+12:02:29 |   10. car w=23 h=20 conf=0.23
+12:02:29 | humans: frame=1338 in_frame=0 total=14 avg_5s=0.04
+12:02:29 | frame 1344: 8 detections
+12:02:29 |   1. car w=57 h=79 conf=0.85
+12:02:29 |   2. car w=51 h=42 conf=0.84
+12:02:29 |   3. car w=132 h=109 conf=0.82
+12:02:29 |   4. car w=62 h=58 conf=0.80
+12:02:29 |   5. car w=23 h=35 conf=0.62
+12:02:29 |   6. car w=43 h=30 conf=0.60
+12:02:29 |   7. car w=45 h=33 conf=0.50
+12:02:29 |   8. car w=27 h=28 conf=0.38
+12:02:29 | humans: frame=1344 in_frame=0 total=14 avg_5s=0.04
+12:02:29 | frame 1353: 10 detections
+12:02:29 |   1. car w=77 h=67 conf=0.86
+12:02:29 |   2. car w=128 h=107 conf=0.83
+12:02:29 |   3. car w=65 h=47 conf=0.79
+12:02:29 |   4. car w=49 h=33 conf=0.68
+12:02:29 |   5. car w=30 h=71 conf=0.66
+12:02:29 |   6. car w=30 h=25 conf=0.57
+12:02:29 |   7. car w=22 h=37 conf=0.46
+12:02:29 |   8. car w=17 h=21 conf=0.28
+12:02:29 |   9. car w=23 h=22 conf=0.25
+12:02:29 |   10. car w=18 h=16 conf=0.23
+12:02:29 | humans: frame=1353 in_frame=0 total=14 avg_5s=0.04
+12:02:29 | frame 1359: 11 detections
+12:02:29 |   1. car w=128 h=109 conf=0.84
+12:02:29 |   2. car w=62 h=75 conf=0.80
+12:02:29 |   3. car w=53 h=35 conf=0.73
+12:02:29 |   4. car w=57 h=53 conf=0.62
+12:02:29 |   5. car w=28 h=28 conf=0.60
+12:02:29 |   6. car w=23 h=37 conf=0.43
+12:02:29 |   7. car w=19 h=23 conf=0.32
+12:02:29 |   8. car w=17 h=23 conf=0.27
+12:02:29 |   9. car w=23 h=23 conf=0.23
+12:02:29 |   10. car w=17 h=23 conf=0.21
+12:02:29 |   11. car w=26 h=24 conf=0.21
+12:02:29 | humans: frame=1359 in_frame=0 total=14 avg_5s=0.00
+12:02:30 | frame 1365: 11 detections
+12:02:30 |   1. car w=48 h=84 conf=0.85
+12:02:30 |   2. car w=131 h=107 conf=0.85
+12:02:30 |   3. car w=81 h=57 conf=0.85
+12:02:30 |   4. car w=54 h=39 conf=0.82
+12:02:30 |   5. car w=29 h=33 conf=0.78
+12:02:30 |   6. car w=24 h=34 conf=0.52
+12:02:30 |   7. car w=17 h=26 conf=0.52
+12:02:30 |   8. car w=16 h=23 conf=0.46
+12:02:30 |   9. car w=13 h=18 conf=0.37
+12:02:30 |   10. car w=14 h=20 conf=0.35
+12:02:30 |   11. car w=15 h=18 conf=0.30
+12:02:30 | humans: frame=1365 in_frame=0 total=14 avg_5s=0.00
+12:02:30 | frame 1371: 16 detections
+12:02:30 |   1. car w=136 h=111 conf=0.85
+12:02:30 |   2. car w=60 h=42 conf=0.80
+12:02:30 |   3. car w=32 h=35 conf=0.76
+12:02:30 |   4. car w=78 h=63 conf=0.61
+12:02:30 |   5. car w=29 h=64 conf=0.59
+12:02:30 |   6. car w=44 h=36 conf=0.51
+12:02:30 |   7. car w=15 h=17 conf=0.50
+12:02:30 |   8. car w=26 h=34 conf=0.46
+12:02:30 |   9. car w=15 h=20 conf=0.46
+12:02:30 |   10. car w=15 h=24 conf=0.44
+12:02:30 |   11. car w=17 h=27 conf=0.39
+12:02:30 |   12. car w=14 h=26 conf=0.36
+12:02:30 |   13. car w=15 h=21 conf=0.35
+12:02:30 |   14. car w=15 h=23 conf=0.33
+12:02:30 |   15. car w=51 h=57 conf=0.21
+12:02:30 |   16. car w=18 h=25 conf=0.21
+12:02:30 | humans: frame=1371 in_frame=0 total=14 avg_5s=0.00
+12:02:30 | frame 1377: 11 detections
+12:02:30 |   1. car w=134 h=113 conf=0.85
+12:02:30 |   2. car w=65 h=45 conf=0.82
+12:02:30 |   3. car w=35 h=36 conf=0.74
+12:02:30 |   4. car w=70 h=71 conf=0.73
+12:02:30 |   5. car w=27 h=32 conf=0.47
+12:02:30 |   6. car w=16 h=21 conf=0.39
+12:02:30 |   7. car w=42 h=33 conf=0.38
+12:02:30 |   8. car w=18 h=28 conf=0.33
+12:02:30 |   9. car w=17 h=25 conf=0.31
+12:02:30 |   10. car w=48 h=71 conf=0.24
+12:02:30 |   11. car w=15 h=26 conf=0.24
+12:02:30 | humans: frame=1377 in_frame=0 total=14 avg_5s=0.00
+12:02:30 | frame 1383: 8 detections
+12:02:30 |   1. car w=56 h=79 conf=0.84
+12:02:30 |   2. car w=133 h=110 conf=0.83
+12:02:30 |   3. car w=71 h=46 conf=0.81
+12:02:30 |   4. car w=35 h=38 conf=0.75
+12:02:30 |   5. car w=29 h=35 conf=0.57
+12:02:30 |   6. car w=19 h=30 conf=0.46
+12:02:30 |   7. car w=16 h=22 conf=0.45
+12:02:30 |   8. car w=19 h=26 conf=0.35
+12:02:30 | humans: frame=1383 in_frame=0 total=14 avg_5s=0.00
+12:02:30 | frame 1389: 10 detections
+12:02:30 |   1. car w=131 h=109 conf=0.84
+12:02:30 |   2. car w=77 h=50 conf=0.80
+12:02:30 |   3. car w=39 h=84 conf=0.73
+12:02:30 |   4. car w=46 h=41 conf=0.61
+12:02:30 |   5. car w=30 h=32 conf=0.57
+12:02:30 |   6. car w=22 h=28 conf=0.46
+12:02:30 |   7. car w=16 h=22 conf=0.39
+12:02:30 |   8. car w=16 h=25 conf=0.33
+12:02:30 |   9. car w=14 h=23 conf=0.24
+12:02:30 |   10. car w=18 h=30 conf=0.22
+12:02:30 | humans: frame=1389 in_frame=0 total=14 avg_5s=0.00
+12:02:31 | frame 1395: 8 detections
+12:02:31 |   1. car w=88 h=56 conf=0.87
+12:02:31 |   2. car w=126 h=107 conf=0.84
+12:02:31 |   3. car w=48 h=40 conf=0.77
+12:02:31 |   4. car w=31 h=34 conf=0.68
+12:02:31 |   5. car w=19 h=65 conf=0.55
+12:02:31 |   6. car w=24 h=28 conf=0.43
+12:02:31 |   7. car w=17 h=23 conf=0.37
+12:02:31 |   8. car w=18 h=30 conf=0.21
+12:02:31 | humans: frame=1395 in_frame=0 total=14 avg_5s=0.00
+12:02:31 | frame 1401: 10 detections
+12:02:31 |   1. car w=87 h=60 conf=0.88
+12:02:31 |   2. car w=131 h=105 conf=0.85
+12:02:31 |   3. car w=53 h=40 conf=0.83
+12:02:31 |   4. car w=30 h=38 conf=0.69
+12:02:31 |   5. car w=46 h=39 conf=0.53
+12:02:31 |   6. car w=24 h=25 conf=0.51
+12:02:31 |   7. car w=27 h=31 conf=0.47
+12:02:31 |   8. car w=20 h=32 conf=0.35
+12:02:31 |   9. car w=15 h=31 conf=0.33
+12:02:31 |   10. car w=14 h=22 conf=0.27
+12:02:31 | humans: frame=1401 in_frame=0 total=14 avg_5s=0.00
+12:02:31 | frame 1407: 10 detections
+12:02:31 |   1. car w=128 h=103 conf=0.88
+12:02:31 |   2. car w=60 h=43 conf=0.83
+12:02:31 |   3. car w=75 h=70 conf=0.80
+12:02:31 |   4. car w=47 h=41 conf=0.58
+12:02:31 |   5. car w=27 h=32 conf=0.53
+12:02:31 |   6. car w=26 h=26 conf=0.47
+12:02:31 |   7. car w=17 h=34 conf=0.43
+12:02:31 |   8. car w=15 h=23 conf=0.28
+12:02:31 |   9. car w=30 h=39 conf=0.27
+12:02:31 |   10. car w=26 h=24 conf=0.20
+12:02:31 | humans: frame=1407 in_frame=0 total=14 avg_5s=0.00
+12:02:31 | frame 1413: 12 detections
+12:02:31 |   1. car w=131 h=106 conf=0.86
+12:02:31 |   2. car w=62 h=44 conf=0.73
+12:02:31 |   3. car w=43 h=43 conf=0.56
+12:02:31 |   4. car w=27 h=27 conf=0.52
+12:02:31 |   5. car w=27 h=31 conf=0.50
+12:02:31 |   6. car w=64 h=55 conf=0.47
+12:02:31 |   7. car w=20 h=37 conf=0.36
+12:02:31 |   8. car w=23 h=29 conf=0.35
+12:02:31 |   9. car w=29 h=39 conf=0.35
+12:02:31 |   10. car w=17 h=25 conf=0.29
+12:02:31 |   11. car w=57 h=33 conf=0.28
+12:02:31 |   12. car w=26 h=38 conf=0.21
+12:02:31 | humans: frame=1413 in_frame=0 total=14 avg_5s=0.00
+12:02:31 | frame 1419: 10 detections
+12:02:31 |   1. car w=128 h=102 conf=0.88
+12:02:31 |   2. car w=52 h=84 conf=0.73
+12:02:31 |   3. car w=28 h=29 conf=0.61
+12:02:31 |   4. car w=71 h=48 conf=0.58
+12:02:31 |   5. car w=31 h=35 conf=0.45
+12:02:31 |   6. car w=43 h=50 conf=0.30
+12:02:31 |   7. car w=21 h=26 conf=0.29
+12:02:31 |   8. car w=31 h=28 conf=0.28
+12:02:31 |   9. car w=23 h=40 conf=0.23
+12:02:31 |   10. car w=31 h=37 conf=0.23
+12:02:31 | humans: frame=1419 in_frame=0 total=14 avg_5s=0.00
+12:02:32 | frame 1425: 9 detections
+12:02:32 |   1. car w=128 h=103 conf=0.87
+12:02:32 |   2. car w=80 h=52 conf=0.81
+12:02:32 |   3. car w=35 h=73 conf=0.64
+12:02:32 |   4. car w=31 h=29 conf=0.56
+12:02:32 |   5. car w=45 h=40 conf=0.54
+12:02:32 |   6. car w=34 h=35 conf=0.52
+12:02:32 |   7. car w=18 h=41 conf=0.29
+12:02:32 |   8. car w=34 h=43 conf=0.28
+12:02:32 |   9. car w=39 h=42 conf=0.25
+12:02:32 | humans: frame=1425 in_frame=0 total=14 avg_5s=0.00
+12:02:32 | frame 1431: 9 detections
+12:02:32 |   1. car w=127 h=103 conf=0.86
+12:02:32 |   2. car w=89 h=58 conf=0.80
+12:02:32 |   3. car w=37 h=38 conf=0.67
+12:02:32 |   4. car w=31 h=31 conf=0.61
+12:02:32 |   5. car w=55 h=29 conf=0.38
+12:02:32 |   6. car w=34 h=40 conf=0.35
+12:02:32 |   7. car w=25 h=44 conf=0.35
+12:02:32 |   8. car w=46 h=54 conf=0.28
+12:02:32 |   9. car w=45 h=38 conf=0.27
+12:02:32 | humans: frame=1431 in_frame=0 total=14 avg_5s=0.00
+12:02:32 | frame 1437: 10 detections
+12:02:32 |   1. car w=128 h=105 conf=0.81
+12:02:32 |   2. car w=82 h=64 conf=0.80
+12:02:32 |   3. car w=36 h=33 conf=0.55
+12:02:32 |   4. car w=40 h=40 conf=0.54
+12:02:32 |   5. car w=40 h=39 conf=0.53
+12:02:32 |   6. car w=33 h=48 conf=0.46
+12:02:32 |   7. car w=24 h=28 conf=0.28
+12:02:32 |   8. car w=34 h=31 conf=0.22
+12:02:32 |   9. car w=49 h=48 conf=0.20
+12:02:32 |   10. car w=24 h=36 conf=0.20
+12:02:32 | humans: frame=1437 in_frame=0 total=14 avg_5s=0.00
+12:02:32 | frame 1443: 8 detections
+12:02:32 |   1. car w=70 h=66 conf=0.78
+12:02:32 |   2. car w=130 h=109 conf=0.76
+12:02:32 |   3. car w=23 h=33 conf=0.66
+12:02:32 |   4. car w=41 h=42 conf=0.65
+12:02:32 |   5. car w=33 h=33 conf=0.55
+12:02:32 |   6. car w=40 h=40 conf=0.52
+12:02:32 |   7. car w=49 h=53 conf=0.46
+12:02:32 |   8. car w=26 h=31 conf=0.31
+12:02:32 | humans: frame=1443 in_frame=0 total=14 avg_5s=0.00
+12:02:32 | frame 1449: 10 detections
+12:02:32 |   1. car w=126 h=97 conf=0.85
+12:02:32 |   2. car w=54 h=76 conf=0.75
+12:02:32 |   3. car w=47 h=47 conf=0.52
+12:02:32 |   4. car w=21 h=32 conf=0.46
+12:02:32 |   5. car w=31 h=35 conf=0.45
+12:02:32 |   6. car w=32 h=55 conf=0.37
+12:02:32 |   7. car w=28 h=27 conf=0.29
+12:02:32 |   8. car w=40 h=40 conf=0.28
+12:02:32 |   9. car w=43 h=58 conf=0.24
+12:02:32 |   10. car w=48 h=57 conf=0.24
+12:02:32 | humans: frame=1449 in_frame=0 total=14 avg_5s=0.00
+12:02:33 | frame 1455: 9 detections
+12:02:33 |   1. car w=124 h=95 conf=0.83
+12:02:33 |   2. car w=42 h=37 conf=0.74
+12:02:33 |   3. car w=55 h=60 conf=0.66
+12:02:33 |   4. car w=52 h=49 conf=0.63
+12:02:33 |   5. car w=39 h=38 conf=0.54
+12:02:33 |   6. car w=37 h=80 conf=0.49
+12:02:33 |   7. car w=19 h=33 conf=0.36
+12:02:33 |   8. car w=38 h=56 conf=0.31
+12:02:33 |   9. car w=28 h=28 conf=0.22
+12:02:33 | humans: frame=1455 in_frame=0 total=14 avg_5s=0.00
+12:02:33 | frame 1461: 9 detections
+12:02:33 |   1. car w=125 h=96 conf=0.80
+12:02:33 |   2. car w=52 h=39 conf=0.80
+12:02:33 |   3. car w=56 h=53 conf=0.80
+12:02:33 |   4. car w=42 h=68 conf=0.56
+12:02:33 |   5. car w=38 h=65 conf=0.53
+12:02:33 |   6. car w=40 h=40 conf=0.51
+12:02:33 |   7. car w=20 h=72 conf=0.34
+12:02:33 |   8. car w=16 h=32 conf=0.26
+12:02:33 |   9. car w=26 h=78 conf=0.24
+12:02:33 | humans: frame=1461 in_frame=0 total=14 avg_5s=0.00
+12:02:33 | frame 1467: 5 detections
+12:02:33 |   1. car w=55 h=42 conf=0.80
+12:02:33 |   2. car w=123 h=101 conf=0.79
+12:02:33 |   3. car w=60 h=58 conf=0.75
+12:02:33 |   4. car w=40 h=76 conf=0.74
+12:02:33 |   5. car w=39 h=37 conf=0.29
+12:02:33 | humans: frame=1467 in_frame=0 total=14 avg_5s=0.00
+12:02:33 | frame 1473: 7 detections
+12:02:33 |   1. car w=123 h=91 conf=0.86
+12:02:33 |   2. car w=55 h=44 conf=0.83
+12:02:33 |   3. car w=67 h=61 conf=0.80
+12:02:33 |   4. car w=26 h=74 conf=0.71
+12:02:33 |   5. car w=41 h=36 conf=0.41
+12:02:33 |   6. car w=42 h=64 conf=0.29
+12:02:33 |   7. car w=38 h=39 conf=0.22
+12:02:33 | humans: frame=1473 in_frame=0 total=14 avg_5s=0.00
+12:02:33 | frame 1479: 6 detections
+12:02:33 |   1. car w=57 h=46 conf=0.84
+12:02:33 |   2. car w=125 h=107 conf=0.82
+12:02:33 |   3. car w=57 h=70 conf=0.75
+12:02:33 |   4. car w=37 h=37 conf=0.45
+12:02:33 |   5. car w=37 h=40 conf=0.33
+12:02:33 |   6. car w=31 h=35 conf=0.23
+12:02:33 | humans: frame=1479 in_frame=0 total=14 avg_5s=0.00
+12:02:34 | frame 1485: 5 detections
+12:02:34 |   1. car w=43 h=82 conf=0.84
+12:02:34 |   2. car w=121 h=93 conf=0.84
+12:02:34 |   3. car w=56 h=49 conf=0.81
+12:02:34 |   4. car w=33 h=44 conf=0.53
+12:02:34 |   5. car w=37 h=34 conf=0.47
+12:02:34 | humans: frame=1485 in_frame=0 total=14 avg_5s=0.00
+12:02:34 | frame 1491: 5 detections
+12:02:34 |   1. car w=120 h=92 conf=0.86
+12:02:34 |   2. car w=73 h=53 conf=0.82
+12:02:34 |   3. car w=30 h=59 conf=0.48
+12:02:34 |   4. car w=39 h=40 conf=0.44
+12:02:34 |   5. car w=36 h=31 conf=0.40
+12:02:34 | humans: frame=1491 in_frame=0 total=14 avg_5s=0.00
+12:02:35 | frame 1497: 4 detections
+12:02:35 |   1. car w=114 h=91 conf=0.87
+12:02:35 |   2. car w=66 h=57 conf=0.85
+12:02:35 |   3. car w=35 h=45 conf=0.57
+12:02:35 |   4. car w=37 h=31 conf=0.29
+12:02:35 | humans: frame=1497 in_frame=0 total=14 avg_5s=0.00
+12:02:35 | frame 1518: 4 detections
+12:02:35 |   1. car w=113 h=89 conf=0.80
+12:02:35 |   2. car w=46 h=55 conf=0.69
+12:02:35 |   3. car w=28 h=71 conf=0.47
+12:02:35 |   4. car w=37 h=30 conf=0.32
+12:02:35 | humans: frame=1518 in_frame=0 total=14 avg_5s=0.00
+12:02:35 | frame 1533: 2 detections
+12:02:35 |   1. car w=108 h=94 conf=0.79
+12:02:35 |   2. car w=51 h=33 conf=0.21
+12:02:35 | humans: frame=1533 in_frame=0 total=14 avg_5s=0.00
+12:02:36 | frame 1539: 2 detections
+12:02:36 |   1. car w=105 h=85 conf=0.74
+12:02:36 |   2. car w=46 h=33 conf=0.32
+12:02:36 | humans: frame=1539 in_frame=0 total=14 avg_5s=0.00
+12:02:36 | frame 1545: 3 detections
+12:02:36 |   1. car w=106 h=95 conf=0.70
+12:02:36 |   2. car w=45 h=34 conf=0.39
+12:02:36 |   3. bus w=75 h=77 conf=0.28
+12:02:36 | humans: frame=1545 in_frame=0 total=14 avg_5s=0.00
+12:02:36 | frame 1551: 4 detections
+12:02:36 |   1. car w=106 h=85 conf=0.74
+12:02:36 |   2. car w=34 h=26 conf=0.39
+12:02:36 |   3. car w=37 h=20 conf=0.24
+12:02:36 |   4. car w=25 h=19 conf=0.22
+12:02:36 | humans: frame=1551 in_frame=0 total=14 avg_5s=0.00
+12:02:36 | frame 1557: 3 detections
+12:02:36 |   1. car w=105 h=100 conf=0.74
+12:02:36 |   2. car w=21 h=21 conf=0.28
+12:02:36 |   3. car w=32 h=25 conf=0.27
+12:02:36 | humans: frame=1557 in_frame=0 total=14 avg_5s=0.00
+12:02:36 | frame 1563: 1 detections
+12:02:36 |   1. car w=101 h=84 conf=0.74
+12:02:36 | humans: frame=1563 in_frame=0 total=14 avg_5s=0.00
+12:02:37 | frame 1569: 1 detections
+12:02:37 |   1. car w=101 h=84 conf=0.79
+12:02:37 | humans: frame=1569 in_frame=0 total=14 avg_5s=0.00
+12:02:37 | frame 1575: 1 detections
+12:02:37 |   1. car w=98 h=81 conf=0.80
+12:02:37 | humans: frame=1575 in_frame=0 total=14 avg_5s=0.00
+12:02:37 | frame 1581: 1 detections
+12:02:37 |   1. car w=95 h=81 conf=0.79
+12:02:37 | humans: frame=1581 in_frame=0 total=14 avg_5s=0.00
+12:02:37 | frame 1587: 1 detections
+12:02:37 |   1. car w=94 h=80 conf=0.80
+12:02:37 | humans: frame=1587 in_frame=0 total=14 avg_5s=0.00
+12:02:37 | frame 1593: 2 detections
+12:02:37 |   1. car w=93 h=81 conf=0.74
+12:02:37 |   2. car w=33 h=26 conf=0.28
+12:02:37 | humans: frame=1593 in_frame=0 total=14 avg_5s=0.00
+12:02:37 | frame 1599: 1 detections
+12:02:37 |   1. car w=93 h=80 conf=0.74
+12:02:37 | humans: frame=1599 in_frame=0 total=14 avg_5s=0.00
+12:02:38 | frame 1605: 4 detections
+12:02:38 |   1. car w=92 h=82 conf=0.84
+12:02:38 |   2. car w=36 h=33 conf=0.48
+12:02:38 |   3. car w=13 h=8 conf=0.25
+12:02:38 |   4. car w=19 h=15 conf=0.23
+12:02:38 | humans: frame=1605 in_frame=0 total=14 avg_5s=0.00
+12:02:38 | frame 1611: 3 detections
+12:02:38 |   1. car w=91 h=82 conf=0.80
+12:02:38 |   2. car w=37 h=39 conf=0.66
+12:02:38 |   3. car w=47 h=28 conf=0.41
+12:02:38 | humans: frame=1611 in_frame=0 total=14 avg_5s=0.00
+12:02:38 | frame 1617: 4 detections
+12:02:38 |   1. car w=89 h=80 conf=0.81
+12:02:38 |   2. car w=40 h=36 conf=0.44
+12:02:38 |   3. car w=13 h=12 conf=0.23
+12:02:38 |   4. car w=15 h=11 conf=0.22
+12:02:38 | humans: frame=1617 in_frame=0 total=14 avg_5s=0.00
+12:02:38 | ALERT | ID-05 | sudden appearance | possible occlusion
+12:02:38 | frame 1623: 3 detections
+12:02:38 |   1. car w=88 h=79 conf=0.72
+12:02:38 |   2. car w=41 h=39 conf=0.34
+12:02:38 |   3. person w=10 h=22 conf=0.26
+12:02:38 | humans: frame=1623 in_frame=1 total=15 avg_5s=0.05
+12:02:39 | ALERT | ID-06 | sudden appearance | possible occlusion
+12:02:39 | frame 1629: 5 detections
+12:02:39 |   1. car w=86 h=74 conf=0.80
+12:02:39 |   2. car w=39 h=35 conf=0.37
+12:02:39 |   3. car w=34 h=25 conf=0.34
+12:02:39 |   4. person w=9 h=21 conf=0.24
+12:02:39 |   5. person w=9 h=20 conf=0.21 id=5 state=moving
+12:02:39 | humans: frame=1629 in_frame=2 total=17 avg_5s=0.14
+12:02:39 | frame 1638: 4 detections
+12:02:39 |   1. car w=87 h=77 conf=0.82
+12:02:39 |   2. car w=45 h=40 conf=0.66
+12:02:39 |   3. car w=36 h=27 conf=0.37
+12:02:39 |   4. car w=18 h=12 conf=0.24
+12:02:39 | humans: frame=1638 in_frame=0 total=17 avg_5s=0.14
+12:02:39 | frame 1644: 5 detections
+12:02:39 |   1. car w=88 h=72 conf=0.85
+12:02:39 |   2. car w=50 h=42 conf=0.61
+12:02:39 |   3. person w=11 h=25 conf=0.46 id=5 state=moving
+12:02:39 |   4. person w=10 h=29 conf=0.33 id=6 state=moving
+12:02:39 |   5. car w=17 h=13 conf=0.25
+12:02:39 | humans: frame=1644 in_frame=2 total=19 avg_5s=0.24
+12:02:40 | ALERT | ID-07 | sudden appearance | possible occlusion
+12:02:40 | frame 1653: 7 detections
+12:02:40 |   1. car w=86 h=73 conf=0.85
+12:02:40 |   2. person w=11 h=23 conf=0.49 id=5 state=moving
+12:02:40 |   3. car w=36 h=26 conf=0.46
+12:02:40 |   4. car w=56 h=47 conf=0.42
+12:02:40 |   5. person w=10 h=24 conf=0.30
+12:02:40 |   6. car w=19 h=15 conf=0.26
+12:02:40 |   7. person w=9 h=23 conf=0.22 id=6 state=moving
+12:02:40 | humans: frame=1653 in_frame=3 total=22 avg_5s=0.38
+12:02:40 | frame 1671: 2 detections
+12:02:40 |   1. car w=83 h=71 conf=0.83
+12:02:40 |   2. car w=71 h=57 conf=0.60
+12:02:40 | humans: frame=1671 in_frame=0 total=22 avg_5s=0.36
+12:02:40 | frame 1677: 3 detections
+12:02:40 |   1. car w=84 h=71 conf=0.83
+12:02:40 |   2. car w=67 h=62 conf=0.70
+12:02:40 |   3. car w=35 h=22 conf=0.24
+12:02:40 | humans: frame=1677 in_frame=0 total=22 avg_5s=0.36
+12:02:40 | frame 1683: 3 detections
+12:02:40 |   1. car w=58 h=65 conf=0.82
+12:02:40 |   2. car w=82 h=67 conf=0.71
+12:02:40 |   3. car w=21 h=15 conf=0.32
+12:02:40 | humans: frame=1683 in_frame=0 total=22 avg_5s=0.36
+12:02:41 | frame 1692: 4 detections
+12:02:41 |   1. car w=82 h=69 conf=0.78
+12:02:41 |   2. car w=41 h=72 conf=0.69
+12:02:41 |   3. car w=30 h=20 conf=0.21
+12:02:41 |   4. car w=21 h=15 conf=0.20
+12:02:41 | humans: frame=1692 in_frame=0 total=22 avg_5s=0.38
+12:02:41 | frame 1704: 2 detections
+12:02:41 |   1. car w=81 h=70 conf=0.82
+12:02:41 |   2. car w=23 h=18 conf=0.35
+12:02:41 | humans: frame=1704 in_frame=0 total=22 avg_5s=0.38
+12:02:41 | frame 1710: 1 detections
+12:02:41 |   1. car w=89 h=88 conf=0.83
+12:02:41 | humans: frame=1710 in_frame=0 total=22 avg_5s=0.38
+12:02:42 | frame 1719: 2 detections
+12:02:42 |   1. car w=84 h=69 conf=0.76
+12:02:42 |   2. car w=25 h=18 conf=0.32
+12:02:42 | humans: frame=1719 in_frame=0 total=22 avg_5s=0.40
+12:02:42 | frame 1728: 2 detections
+12:02:42 |   1. car w=81 h=70 conf=0.82
+12:02:42 |   2. car w=24 h=20 conf=0.27
+12:02:42 | humans: frame=1728 in_frame=0 total=22 avg_5s=0.40
+12:02:42 | frame 1734: 1 detections
+12:02:42 |   1. car w=85 h=83 conf=0.54
+12:02:42 | humans: frame=1734 in_frame=0 total=22 avg_5s=0.40
+12:02:42 | frame 1746: 2 detections
+12:02:42 |   1. car w=82 h=65 conf=0.28
+12:02:42 |   2. car w=27 h=21 conf=0.23
+12:02:42 | humans: frame=1746 in_frame=0 total=22 avg_5s=0.42
+12:02:43 | frame 1752: 3 detections
+12:02:43 |   1. car w=81 h=62 conf=0.71
+12:02:43 |   2. car w=27 h=23 conf=0.61
+12:02:43 |   3. car w=52 h=27 conf=0.36
+12:02:43 | humans: frame=1752 in_frame=0 total=22 avg_5s=0.42
+12:02:43 | frame 1758: 2 detections
+                                 12:02:43 |   1. car w=83 h=62 conf=0.68
+                                                   12:02:43 |   2. car w=29 h=23 conf=0.55
+                                                          12:02:43 | humans: frame=1758 in_frame=0 total=22 avg_5s=0.42
+                                 12:02:43 | frame 1764: 2 detections
+                                        12:02:43 |   1. car w=30 h=24 conf=0.80
+                                                          12:02:43 |   2. car w=89 h=69 conf=0.55
+                                  12:02:43 | humans: frame=1764 in_frame=0 total=22 avg_5s=0.42
+                                         12:02:43 | ALERT | ID-07 | sudden disappearance | possible occlusion
+                                        12:02:43 | frame 1770: 3 detections
+                                        12:02:43 |   1. car w=32 h=24 conf=0.82
+                                                           12:02:43 |   2. car w=89 h=67 conf=0.72
+                                  12:02:43 |   3. traffic light w=46 h=14 conf=0.24
+                                        12:02:43 | humans: frame=1770 in_frame=0 total=22 avg_5s=0.42
+                                         12:02:43 | ALERT | ID-05 | sudden disappearance | possible occlusion
+                                                           12:02:43 | ALERT | ID-06 | sudden disappearance | possible occlusion
+                                  12:02:43 | frame 1776: 4 detections
+                                        12:02:43 |   1. car w=34 h=26 conf=0.80
+                                         12:02:43 |   2. car w=87 h=68 conf=0.64
+                                        12:02:43 |   3. car w=33 h=19 conf=0.31
+                                                           12:02:43 |   4. car w=14 h=14 conf=0.24
+                                  12:02:43 | humans: frame=1776 in_frame=0 total=22 avg_5s=0.37
+                                        12:02:44 | frame 1782: 4 detections
+                                        12:02:44 |   1. car w=35 h=27 conf=0.82
+                                          12:02:44 |   2. car w=88 h=66 conf=0.60
+                                                           12:02:44 |   3. traffic light w=53 h=24 conf=0.31
+                                  12:02:44 |   4. traffic light w=11 h=27 conf=0.30
+                                        12:02:44 | humans: frame=1782 in_frame=0 total=22 avg_5s=0.26
+                                        12:02:44 | frame 1788: 3 detections
+                                        12:02:44 |   1. car w=34 h=28 conf=0.80
+                                          12:02:44 |   2. car w=87 h=66 conf=0.63
+                                                           12:02:44 |   3. car w=37 h=16 conf=0.24
+                                  12:02:44 | humans: frame=1788 in_frame=0 total=22 avg_5s=0.25
+                                         12:02:44 | frame 1794: 5 detections
+                                        12:02:44 |   1. car w=39 h=29 conf=0.81
+                                                           12:02:44 |   2. car w=90 h=75 conf=0.74
+                                  12:02:44 |   3. car w=40 h=24 conf=0.57
+                                         12:02:44 |   4. car w=27 h=36 conf=0.25
+                                        12:02:44 |   5. car w=38 h=39 conf=0.23
+                                                           12:02:44 | humans: frame=1794 in_frame=0 total=22 avg_5s=0.25
+                                  12:02:44 | frame 1800: 3 detections
+                                         12:02:44 |   1. car w=44 h=31 conf=0.78
+                                         12:02:44 |   2. car w=87 h=70 conf=0.71
+                                          12:02:44 |   3. car w=29 h=25 conf=0.31
+                                                           12:02:44 | humans: frame=1800 in_frame=0 total=22 avg_5s=0.15
+                                  12:02:44 | frame 1806: 3 detections
+                                        12:02:44 |   1. car w=44 h=33 conf=0.81
+                                         12:02:44 |   2. car w=87 h=74 conf=0.67
+                                          12:02:44 |   3. car w=34 h=26 conf=0.33
+                                                           12:02:44 | humans: frame=1806 in_frame=0 total=22 avg_5s=0.14
+                                  12:02:45 | frame 1812: 5 detections
+                                         12:02:45 |   1. car w=50 h=34 conf=0.83
+                                         12:02:45 |   2. car w=82 h=69 conf=0.76
+                                                           12:02:45 |   3. car w=37 h=28 conf=0.34
+                                  12:02:45 |   4. car w=47 h=39 conf=0.32
+                                         12:02:45 |   5. car w=39 h=57 conf=0.29
+                                        12:02:45 | humans: frame=1812 in_frame=0 total=22 avg_5s=0.14
+                                                           12:02:45 | frame 1818: 3 detections
+                                  12:02:45 |   1. car w=54 h=36 conf=0.85
+                                         12:02:45 |   2. car w=84 h=66 conf=0.81
+                                        12:02:45 |   3. car w=41 h=29 conf=0.34
+                                                           12:02:45 | humans: frame=1818 in_frame=0 total=22 avg_5s=0.00
+                                   12:02:46 | frame 1839: 5 detections
+                                         12:02:46 |   1. car w=41 h=47 conf=0.85
+                                        12:02:46 |   2. car w=81 h=60 conf=0.73
+                                                            12:02:46 |   3. car w=70 h=43 conf=0.56
+                                   12:02:46 |   4. car w=39 h=33 conf=0.25
+                                         12:02:46 |   5. car w=34 h=19 conf=0.25
+                                        12:02:46 | humans: frame=1839 in_frame=0 total=22 avg_5s=0.00
+                                                            12:02:46 | frame 1845: 3 detections
+                                   12:02:46 |   1. car w=81 h=60 conf=0.83
+                                         12:02:46 |   2. car w=29 h=52 conf=0.78
+                                         12:02:46 |   3. car w=81 h=44 conf=0.35
+                                                            12:02:46 | humans: frame=1845 in_frame=0 total=22 avg_5s=0.00
+                                   12:02:46 | frame 1854: 3 detections
+                                          12:02:46 |   1. car w=75 h=61 conf=0.73
+                                         12:02:46 |   2. car w=12 h=44 conf=0.36
+                                                            12:02:46 |   3. car w=43 h=31 conf=0.22
+                                   12:02:46 | humans: frame=1854 in_frame=0 total=22 avg_5s=0.00
+                                          12:02:46 | frame 1860: 6 detections
+                                         12:02:46 |   1. car w=75 h=60 conf=0.80
+                                                            12:02:46 |   2. bus w=75 h=87 conf=0.53
+                                   12:02:46 |   3. car w=38 h=29 conf=0.36
+                                          12:02:46 |   4. car w=41 h=35 conf=0.32
+                                         12:02:46 |   5. car w=24 h=29 conf=0.21
+                                                            12:02:46 |   6. car w=41 h=27 conf=0.21
+                                   12:02:46 | humans: frame=1860 in_frame=0 total=22 avg_5s=0.00
+                                         12:02:46 | frame 1866: 6 detections
+                                          12:02:46 |   1. car w=74 h=57 conf=0.79
+                                                            12:02:46 |   2. car w=58 h=52 conf=0.30
+                                   12:02:46 |   3. car w=46 h=35 conf=0.30
+                                         12:02:46 |   4. car w=40 h=29 conf=0.29
+                                         12:02:46 |   5. car w=21 h=18 conf=0.27
+                                                            12:02:46 |   6. bus w=63 h=90 conf=0.25
+                                   12:02:46 | humans: frame=1866 in_frame=0 total=22 avg_5s=0.00
+                                         12:02:47 | frame 1872: 4 detections
+                                            12:02:47 |   1. car w=74 h=60 conf=0.87
+                                          12:02:47 |   2. car w=34 h=39 conf=0.43
+                                                            12:02:47 |   3. car w=39 h=30 conf=0.30
+                                   12:02:47 |   4. car w=48 h=25 conf=0.22
+                                          12:02:47 | humans: frame=1872 in_frame=0 total=22 avg_5s=0.00
+                                         12:02:47 | frame 1878: 4 detections
+                                          12:02:47 |   1. car w=73 h=63 conf=0.71
+                                            12:02:47 |   2. car w=47 h=37 conf=0.66
+                                                            12:02:47 |   3. car w=40 h=38 conf=0.64
+                                   12:02:47 |   4. car w=50 h=26 conf=0.38
+                                          12:02:47 | humans: frame=1878 in_frame=0 total=22 avg_5s=0.00
+                                        12:02:47 | frame 1893: 5 detections
+                                          12:02:47 |   1. car w=70 h=54 conf=0.64
+                                                            12:02:47 |   2. car w=50 h=38 conf=0.54
+                                   12:02:47 |   3. car w=23 h=31 conf=0.41
+                                          12:02:47 |   4. car w=25 h=43 conf=0.34
+                                                            12:02:47 |   5. car w=31 h=31 conf=0.21
+                                   12:02:47 | humans: frame=1893 in_frame=0 total=22 avg_5s=0.00
+                                          12:02:48 | frame 1902: 3 detections
+                                                            12:02:48 |   1. car w=71 h=62 conf=0.59
+                                   12:02:48 |   2. car w=33 h=41 conf=0.41
+                                          12:02:48 |   3. car w=63 h=42 conf=0.23
+                                                            12:02:48 | humans: frame=1902 in_frame=0 total=22 avg_5s=0.00
+                                   12:02:48 | frame 1911: 2 detections
+                                          12:02:48 |   1. car w=68 h=55 conf=0.75
+                                                            12:02:48 |   2. car w=64 h=42 conf=0.27
+                                   12:02:48 | humans: frame=1911 in_frame=0 total=22 avg_5s=0.00
+                                          12:02:49 | frame 1935: 1 detections
+                                                            12:02:49 |   1. car w=74 h=70 conf=0.73
+                                   12:02:49 | humans: frame=1935 in_frame=0 total=22 avg_5s=0.00
+                                          12:02:49 | ALERT | ID-08 | sudden appearance | possible occlusion
+                                                            12:02:49 | frame 1944: 2 detections
+                                   12:02:49 |   1. car w=61 h=61 conf=0.29
+                                          12:02:49 |   2. person w=77 h=231 conf=0.22
+                                                            12:02:49 | humans: frame=1944 in_frame=1 total=23 avg_5s=0.06
+                                   12:02:49 | frame 1950: 1 detections
+                                          12:02:49 |   1. car w=45 h=62 conf=0.24
+                                                            12:02:49 | humans: frame=1950 in_frame=0 total=23 avg_5s=0.06
+                                   12:02:50 | frame 1965: 1 detections
+                                          12:02:50 |   1. car w=48 h=83 conf=0.27
+                                                            12:02:50 | humans: frame=1965 in_frame=0 total=23 avg_5s=0.07
+                                   12:02:50 | frame 1971: 1 detections
+                                          12:02:50 |   1. car w=49 h=63 conf=0.64
+                                                            12:02:50 | humans: frame=1971 in_frame=0 total=23 avg_5s=0.06
+                                   12:02:50 | frame 1983: 1 detections
+                                          12:02:50 |   1. car w=60 h=83 conf=0.29
+                                          12:02:50 | humans: frame=1983 in_frame=0 total=23 avg_5s=0.06
+                                                            12:02:50 | frame 1989: 1 detections
+                                   12:02:50 |   1. car w=64 h=83 conf=0.23
+                                          12:02:50 | humans: frame=1989 in_frame=0 total=23 avg_5s=0.06
+                                                            12:02:51 | frame 1995: 2 detections
+                                   12:02:51 |   1. car w=69 h=59 conf=0.49
+                                            12:02:51 |   2. car w=20 h=22 conf=0.24
+                                                            12:02:51 | humans: frame=1995 in_frame=0 total=23 avg_5s=0.07
+                                   12:02:52 | frame 2022: 2 detections
+                                            12:02:52 |   1. car w=81 h=58 conf=0.54
+                                                            12:02:52 |   2. car w=32 h=28 conf=0.34
+                                   12:02:52 | humans: frame=2022 in_frame=0 total=23 avg_5s=0.08
+                                            12:02:52 | frame 2037: 4 detections
+                                        12:02:52 |   1. car w=85 h=59 conf=0.66
+                                                            12:02:52 |   2. car w=31 h=29 conf=0.52
+                                   12:02:52 |   3. car w=33 h=42 conf=0.46
+                                            12:02:52 |   4. car w=84 h=37 conf=0.33
+                                        12:02:52 | humans: frame=2037 in_frame=0 total=23 avg_5s=0.08
+                                                            12:02:53 | frame 2052: 4 detections
+                                   12:02:53 |   1. car w=89 h=66 conf=0.82
+                                            12:02:53 |   2. car w=30 h=29 conf=0.60
+                                                            12:02:53 |   3. car w=21 h=19 conf=0.29
+                                   12:02:53 |   4. car w=19 h=19 conf=0.22
+                                            12:02:53 | humans: frame=2052 in_frame=0 total=23 avg_5s=0.08
+                                          12:02:53 | frame 2064: 5 detections
+                                        12:02:53 |   1. car w=86 h=68 conf=0.74
+                                                            12:02:53 |   2. car w=106 h=69 conf=0.33
+                                   12:02:53 |   3. car w=31 h=32 conf=0.32
+                                            12:02:53 |   4. car w=21 h=19 conf=0.25
+                                          12:02:53 |   5. car w=23 h=19 conf=0.21
+                                                            12:02:53 | humans: frame=2064 in_frame=0 total=23 avg_5s=0.08
+                                   12:02:53 | frame 2070: 3 detections
+                                          12:02:53 |   1. car w=88 h=66 conf=0.74
+                                                            12:02:53 |   2. car w=34 h=32 conf=0.39
+                                   12:02:53 |   3. car w=101 h=45 conf=0.36
+                                         12:02:53 | humans: frame=2070 in_frame=0 total=23 avg_5s=0.07
+                                                            12:02:54 | frame 2079: 2 detections
+                                   12:02:54 |   1. car w=91 h=68 conf=0.70
+                                          12:02:54 |   2. car w=37 h=35 conf=0.54
+                                                            12:02:54 | humans: frame=2079 in_frame=0 total=23 avg_5s=0.07
+                                   12:02:54 | ALERT | ID-08 | sudden disappearance | possible occlusion
+                                         12:02:54 | frame 2088: 2 detections
+                                                            12:02:54 |   1. car w=78 h=67 conf=0.68
+                                   12:02:54 |   2. car w=33 h=32 conf=0.53
+                                          12:02:54 | humans: frame=2088 in_frame=0 total=23 avg_5s=0.07
+                                                            12:02:54 | frame 2094: 2 detections
+                                   12:02:54 |   1. car w=95 h=73 conf=0.82
+                                          12:02:54 |   2. car w=33 h=33 conf=0.46
+                                                            12:02:54 | humans: frame=2094 in_frame=0 total=23 avg_5s=0.00
+                                   12:02:54 | frame 2100: 4 detections
+                                          12:02:54 |   1. car w=93 h=67 conf=0.78
+                                                            12:02:54 |   2. car w=18 h=23 conf=0.40
+                                   12:02:54 |   3. car w=35 h=36 conf=0.38
+                                          12:02:54 |   4. car w=15 h=18 conf=0.24
+                                                            12:02:54 | humans: frame=2100 in_frame=0 total=23 avg_5s=0.00
+                                   12:02:54 | frame 2106: 3 detections
+                                          12:02:54 |   1. car w=91 h=72 conf=0.87
+                                            12:02:54 |   2. car w=24 h=20 conf=0.41
+                                        12:02:54 |   3. car w=15 h=18 conf=0.30
+                                                            12:02:54 | humans: frame=2106 in_frame=0 total=23 avg_5s=0.00
+                                   12:02:55 | frame 2115: 3 detections
+                                          12:02:55 |   1. car w=89 h=73 conf=0.81
+                                            12:02:55 |   2. car w=16 h=22 conf=0.45
+                                        12:02:55 |   3. car w=23 h=25 conf=0.27
+                                                            12:02:55 | humans: frame=2115 in_frame=0 total=23 avg_5s=0.00
+                                   12:02:55 | frame 2121: 4 detections
+                                          12:02:55 |   1. car w=87 h=72 conf=0.86
+                                            12:02:55 |   2. car w=24 h=24 conf=0.48
+                                        12:02:55 |   3. car w=36 h=23 conf=0.42
+                                                            12:02:55 |   4. car w=15 h=15 conf=0.30
+                                   12:02:55 | humans: frame=2121 in_frame=0 total=23 avg_5s=0.00
+                                          12:02:55 | frame 2127: 2 detections
+                                        12:02:55 |   1. car w=88 h=70 conf=0.85
+                                            12:02:55 |   2. car w=26 h=27 conf=0.42
+                                                            12:02:55 | humans: frame=2127 in_frame=0 total=23 avg_5s=0.00
+                                   12:02:55 | frame 2136: 2 detections
+                                          12:02:55 |   1. car w=85 h=72 conf=0.78
+                                            12:02:56 |   2. car w=27 h=29 conf=0.41
+                                        12:02:56 | humans: frame=2136 in_frame=0 total=23 avg_5s=0.00
+                                                            12:02:56 | frame 2145: 4 detections
+                                   12:02:56 |   1. car w=86 h=71 conf=0.82
+                                          12:02:56 |   2. car w=29 h=30 conf=0.59
+                                        12:02:56 |   3. car w=20 h=15 conf=0.24
+                                            12:02:56 |   4. car w=15 h=16 conf=0.22
+                                                            12:02:56 | humans: frame=2145 in_frame=0 total=23 avg_5s=0.00
+                                   12:02:56 | frame 2154: 3 detections
+                                          12:02:56 |   1. car w=84 h=73 conf=0.80
+                                            12:02:56 |   2. car w=30 h=33 conf=0.48
+                                                            12:02:56 |   3. car w=15 h=16 conf=0.25
+                                   12:02:56 | humans: frame=2154 in_frame=0 total=23 avg_5s=0.00
+                                          12:02:56 | frame 2160: 1 detections
+                                        12:02:56 |   1. car w=86 h=77 conf=0.73
+                                                            12:02:56 | humans: frame=2160 in_frame=0 total=23 avg_5s=0.00
+                                   12:02:57 | frame 2169: 1 detections
+                                          12:02:57 |   1. car w=73 h=59 conf=0.68
+                                                            12:02:57 | humans: frame=2169 in_frame=0 total=23 avg_5s=0.00
+                                   12:02:57 | frame 2178: 1 detections
+                                          12:02:57 |   1. car w=73 h=72 conf=0.73
+                                                            12:02:57 | humans: frame=2178 in_frame=0 total=23 avg_5s=0.00
+                                   12:02:57 | frame 2187: 1 detections
+                                            12:02:57 |   1. car w=73 h=72 conf=0.73
+                                                            12:02:57 | humans: frame=2187 in_frame=0 total=23 avg_5s=0.00
+                                   12:02:58 | frame 2199: 1 detections
+                                            12:02:58 |   1. car w=73 h=72 conf=0.79
+                                                            12:02:58 | humans: frame=2199 in_frame=0 total=23 avg_5s=0.00
+                                   12:02:58 | frame 2211: 1 detections
+                                            12:02:58 |   1. car w=73 h=70 conf=0.76
+                                                            12:02:58 | humans: frame=2211 in_frame=0 total=23 avg_5s=0.00
+                                   12:02:58 | ALERT | ID-09 | sudden appearance | possible occlusion
+                                            12:02:58 | frame 2217: 3 detections
+                                                            12:02:58 |   1. car w=51 h=73 conf=0.75
+                                   12:02:58 |   2. car w=49 h=56 conf=0.60
+                                            12:02:58 |   3. person w=13 h=27 conf=0.23
+                                                            12:02:58 | humans: frame=2217 in_frame=1 total=24 avg_5s=0.05
+                                   12:02:59 | ALERT | ID-10 | sudden appearance | possible occlusion
+                                            12:02:59 | ALERT | ID-11 | sudden appearance | possible occlusion
+                                          12:02:59 | frame 2226: 4 detections
+                                                            12:02:59 |   1. car w=56 h=66 conf=0.46
+                                   12:02:59 |   2. person w=15 h=30 conf=0.34 id=9 state=moving
+                                          12:02:59 |   3. person w=15 h=35 conf=0.29
+                                        12:02:59 |   4. person w=15 h=35 conf=0.24
+                                                            12:02:59 | humans: frame=2226 in_frame=3 total=27 avg_5s=0.21
+                                   12:02:59 | TTS disabled: No module named 'comtypes'
+                                         12:02:59 | AGENT | *   Two individuals, Person 05 and Person 06, were recently observed moving in frame 1653 at 06:32:40Z.
+*   Earlier activity included Person 01, Person 02, and Person 03 moving through frames 1011-1047 around 06:32:18-19Z.
+*   No loitering or unusual activity spikes were noted in the log.
+                                                                                                                                         12:02:59 | frame 2235: 2 detections
+                                         12:02:59 |   1. car w=66 h=78 conf=0.85
+                                            12:02:59 |   2. car w=36 h=38 conf=0.27
+                                          12:02:59 | humans: frame=2235 in_frame=0 total=27 avg_5s=0.21
+                                                            12:02:59 | frame 2244: 3 detections
+                                   12:02:59 |   1. car w=76 h=80 conf=0.88
+                                         12:02:59 |   2. car w=39 h=17 conf=0.35
+                                          12:02:59 |   3. person w=10 h=23 conf=0.32 id=9 state=moving
+                                            12:02:59 | humans: frame=2244 in_frame=1 total=28 avg_5s=0.26
+                                                            12:02:59 | ALERT | ID-12 | sudden appearance | possible occlusion
+                                   12:02:59 | frame 2250: 5 detections
+                                         12:02:59 |   1. car w=77 h=81 conf=0.82
+                                          12:02:59 |   2. car w=43 h=20 conf=0.29
+                                                            12:03:00 |   3. person w=11 h=28 conf=0.27 id=9 state=moving
+                                   12:03:00 |   4. person w=31 h=66 conf=0.25
+                                         12:03:00 |   5. person w=17 h=31 conf=0.20 id=10 state=moving
+                                            12:03:00 | humans: frame=2250 in_frame=3 total=31 avg_5s=0.47
+                                                            12:03:00 | ALERT | ID-13 | sudden appearance | possible occlusion
+                                   12:03:00 | frame 2265: 5 detections
+                                         12:03:00 |   1. car w=91 h=71 conf=0.69
+                                          12:03:00 |   2. truck w=38 h=40 conf=0.39
+                                          12:03:00 |   3. person w=18 h=29 conf=0.33 id=9 state=moving
+                                                            12:03:00 |   4. person w=31 h=67 conf=0.33
+                                   12:03:00 |   5. person w=22 h=65 conf=0.28 id=12 state=moving
+                                         12:03:00 | humans: frame=2265 in_frame=3 total=34 avg_5s=0.65
+                                          12:03:00 | frame 2274: 4 detections
+                                                            12:03:00 |   1. car w=96 h=73 conf=0.83
+                                   12:03:00 |   2. truck w=37 h=39 conf=0.55
+                                         12:03:00 |   3. person w=33 h=60 conf=0.30 id=12 state=moving
+                                          12:03:00 |   4. car w=25 h=20 conf=0.24
+                                                            12:03:00 | humans: frame=2274 in_frame=1 total=35 avg_5s=0.71
+                                   12:03:00 | frame 2280: 4 detections
+                                         12:03:00 |   1. car w=96 h=67 conf=0.83
+                                          12:03:00 |   2. bus w=37 h=38 conf=0.39
+                                                            12:03:00 |   3. truck w=37 h=38 conf=0.35
+                                   12:03:00 |   4. car w=22 h=17 conf=0.31
+                                         12:03:00 | humans: frame=2280 in_frame=0 total=35 avg_5s=0.71
+                                          12:03:01 | frame 2292: 2 detections
+                                            12:03:01 |   1. car w=90 h=61 conf=0.84
+                                                            12:03:01 |   2. truck w=39 h=38 conf=0.49
+                                   12:03:01 | humans: frame=2292 in_frame=0 total=35 avg_5s=0.71
+                                         12:03:01 | frame 2304: 2 detections
+                                          12:03:01 |   1. car w=82 h=56 conf=0.84
+                                            12:03:01 |   2. truck w=37 h=38 conf=0.55
+                                        12:03:01 | humans: frame=2304 in_frame=0 total=35 avg_5s=0.75
+                                        12:03:01 | frame 2310: 3 detections
+                                                            12:03:01 |   1. car w=78 h=50 conf=0.67
+                                   12:03:01 |   2. truck w=34 h=36 conf=0.55
+                                         12:03:01 |   3. car w=23 h=18 conf=0.23
+                                        12:03:01 | humans: frame=2310 in_frame=0 total=35 avg_5s=0.71
+                                            12:03:02 | frame 2319: 2 detections
+                                          12:03:02 |   1. car w=72 h=49 conf=0.85
+                                                            12:03:02 |   2. truck w=34 h=33 conf=0.42
+                                   12:03:02 | humans: frame=2319 in_frame=0 total=35 avg_5s=0.75
+                                         12:03:02 | ALERT | ID-14 | sudden appearance | possible occlusion
+                                          12:03:02 | frame 2334: 3 detections
+                                        12:03:02 |   1. car w=67 h=45 conf=0.83
+                                            12:03:02 |   2. person w=70 h=196 conf=0.82
+                                                            12:03:02 |   3. car w=20 h=21 conf=0.37
+                                   12:03:02 | humans: frame=2334 in_frame=1 total=36 avg_5s=0.81
+                                         12:03:02 | ALERT | ID-15 | sudden appearance | possible occlusion
+                                            12:03:02 | frame 2343: 3 detections
+                                                            12:03:02 |   1. person w=69 h=193 conf=0.86 id=14 state=moving
+                                   12:03:02 |   2. person w=69 h=193 conf=0.80
+                                         12:03:02 |   3. car w=50 h=41 conf=0.61
+                                        12:03:02 | humans: frame=2343 in_frame=2 total=38 avg_5s=0.94
+                                          12:03:03 | frame 2352: 4 detections
+                                            12:03:03 |   1. person w=83 h=198 conf=0.88 id=12 state=moving
+                                                            12:03:03 |   2. person w=70 h=191 conf=0.78 id=14 state=moving
+                                   12:03:03 |   3. person w=42 h=110 conf=0.36 id=9 state=moving
+                                         12:03:03 |   4. car w=50 h=39 conf=0.34
+                                          12:03:03 | humans: frame=2352 in_frame=3 total=41 avg_5s=1.12
+                                            12:03:03 | frame 2367: 3 detections
+                                                            12:03:03 |   1. person w=57 h=199 conf=0.86 id=13 state=moving
+                                   12:03:03 |   2. person w=70 h=191 conf=0.83 id=12 state=moving
+                                          12:03:03 |   3. person w=56 h=125 conf=0.82 id=9 state=moving
+                                           12:03:03 | humans: frame=2367 in_frame=3 total=44 avg_5s=1.31
+                                                            12:03:04 | ALERT | ID-11 | sudden disappearance | possible occlusion
+                                   12:03:04 | frame 2376: 7 detections
+                                          12:03:04 |   1. person w=82 h=197 conf=0.86 id=12 state=moving
+                                                            12:03:04 |   2. person w=46 h=125 conf=0.81 id=9 state=moving
+                                   12:03:04 |   3. car w=37 h=37 conf=0.63
+                                          12:03:04 |   4. car w=51 h=36 conf=0.41
+                                                            12:03:04 |   5. backpack w=38 h=55 conf=0.30
+                                   12:03:04 |   6. bus w=36 h=26 conf=0.23
+                                          12:03:04 |   7. baseball glove w=25 h=28 conf=0.22
+                                                            12:03:04 | humans: frame=2376 in_frame=2 total=46 avg_5s=1.27
+                                   12:03:04 | frame 2388: 6 detections
+                                          12:03:04 |   1. person w=49 h=198 conf=0.86 id=12 state=moving
+                                                            12:03:04 |   2. person w=58 h=133 conf=0.81 id=9 state=moving
+                                   12:03:04 |   3. car w=33 h=25 conf=0.48
+                                          12:03:04 |   4. bus w=153 h=83 conf=0.47
+                                        12:03:04 |   5. handbag w=19 h=55 conf=0.36
+                                                            12:03:04 |   6. backpack w=28 h=36 conf=0.25
+                                   12:03:04 | humans: frame=2388 in_frame=2 total=48 avg_5s=1.40
+                                          12:03:04 | frame 2400: 5 detections
+                                        12:03:04 |   1. person w=55 h=138 conf=0.90 id=9 state=moving
+                                                            12:03:04 |   2. car w=39 h=27 conf=0.76
+                                   12:03:04 |   3. person w=46 h=167 conf=0.68 id=12 state=moving
+                                          12:03:04 |   4. car w=63 h=51 conf=0.25
+                                          12:03:04 |   5. truck w=21 h=24 conf=0.22
+                                                            12:03:04 | humans: frame=2400 in_frame=2 total=50 avg_5s=1.47
+                                   12:03:05 | frame 2409: 3 detections
+                                          12:03:05 |   1. person w=48 h=141 conf=0.79 id=9 state=moving
+                                               12:03:05 |   2. person w=27 h=79 conf=0.44 id=13 state=moving
+                                                            12:03:05 |   3. train w=155 h=70 conf=0.34
+                                   12:03:05 | humans: frame=2409 in_frame=2 total=52 avg_5s=1.40
+                                          12:03:05 | ALERT | ID-10 | sudden disappearance | possible occlusion
+                                                            12:03:05 | frame 2418: 1 detections
+                                   12:03:05 |   1. person w=66 h=139 conf=0.64 id=9 state=moving
+                                          12:03:05 | humans: frame=2418 in_frame=1 total=53 avg_5s=1.27
+                                                            12:03:05 | frame 2427: 3 detections
+                                   12:03:05 |   1. person w=44 h=142 conf=0.81 id=9 state=moving
+                                          12:03:05 |   2. car w=142 h=70 conf=0.56
+                                                            12:03:05 |   3. handbag w=13 h=43 conf=0.27
+                                   12:03:05 | humans: frame=2427 in_frame=1 total=54 avg_5s=1.27
+                                          12:03:05 | frame 2433: 2 detections
+                                                            12:03:05 |   1. car w=128 h=63 conf=0.55
+                                   12:03:05 |   2. person w=40 h=145 conf=0.52 id=9 state=moving
+                                           12:03:05 | humans: frame=2433 in_frame=1 total=55 avg_5s=1.33
+                                          12:03:06 | frame 2442: 2 detections
+                                                            12:03:06 |   1. car w=108 h=59 conf=0.87
+                                   12:03:06 |   2. car w=51 h=25 conf=0.27
+                                          12:03:06 | humans: frame=2442 in_frame=0 total=55 avg_5s=1.25
+                                                            12:03:06 | frame 2451: 2 detections
+                                   12:03:06 |   1. car w=88 h=53 conf=0.83
+                                          12:03:06 |   2. car w=43 h=30 conf=0.66
+                                        12:03:06 | humans: frame=2451 in_frame=0 total=55 avg_5s=1.25
+                                                            12:03:06 | frame 2457: 5 detections
+                                   12:03:06 |   1. car w=37 h=28 conf=0.54
+                                         12:03:06 |   2. car w=77 h=52 conf=0.49
+                                        12:03:06 |   3. car w=53 h=50 conf=0.31
+                                                            12:03:06 |   4. person w=7 h=22 conf=0.26 id=13 state=moving
+                                   12:03:06 |   5. car w=21 h=16 conf=0.23
+                                        12:03:06 | humans: frame=2457 in_frame=1 total=56 avg_5s=1.31
+                                         12:03:06 | frame 2463: 3 detections
+                                                            12:03:06 |   1. car w=58 h=52 conf=0.58
+                                   12:03:06 |   2. person w=9 h=22 conf=0.33 id=13 state=moving
+                                        12:03:06 |   3. car w=41 h=27 conf=0.23
+                                                            12:03:06 | humans: frame=2463 in_frame=1 total=57 avg_5s=1.38
+                                   12:03:07 | frame 2469: 3 detections
+                                        12:03:07 |   1. person w=8 h=21 conf=0.44 id=13 state=moving
+                                        12:03:07 |   2. car w=62 h=66 conf=0.21
+                                                            12:03:07 |   3. car w=42 h=27 conf=0.21
+                                   12:03:07 | humans: frame=2469 in_frame=1 total=58 avg_5s=1.35
+                                        12:03:07 | ALERT | ID-15 | sudden disappearance | possible occlusion
+                                        12:03:07 | frame 2478: 3 detections
+                                        12:03:07 |   1. car w=56 h=43 conf=0.42
+                                                            12:03:07 |   2. car w=30 h=35 conf=0.33
+                                   12:03:07 |   3. person w=8 h=22 conf=0.32 id=13 state=moving
+                                        12:03:07 | humans: frame=2478 in_frame=1 total=59 avg_5s=1.41
+                                        12:03:07 | frame 2487: 1 detections
+                                        12:03:07 |   1. car w=51 h=43 conf=0.40
+                                        12:03:07 | humans: frame=2487 in_frame=0 total=59 avg_5s=1.33
+                                        12:03:07 | ALERT | ID-14 | sudden disappearance | possible occlusion
+                                                            12:03:07 | frame 2493: 1 detections
+                                   12:03:07 |   1. car w=46 h=37 conf=0.63
+                                        12:03:07 | humans: frame=2493 in_frame=0 total=59 avg_5s=1.28
+                                        12:03:08 | frame 2499: 1 detections
+                                        12:03:08 |   1. car w=44 h=36 conf=0.73
+                                        12:03:08 | humans: frame=2499 in_frame=0 total=59 avg_5s=1.17
+                                        12:03:08 | frame 2505: 1 detections
+                                                            12:03:08 |   1. car w=44 h=36 conf=0.70
+                                   12:03:08 | humans: frame=2505 in_frame=0 total=59 avg_5s=1.11
+                                        12:03:08 | frame 2511: 3 detections
+                                        12:03:08 |   1. car w=45 h=39 conf=0.73
+                                        12:03:08 |   2. car w=44 h=179 conf=0.24
+                                        12:03:08 |   3. car w=42 h=36 conf=0.20
+                                        12:03:08 | humans: frame=2511 in_frame=0 total=59 avg_5s=0.95
+                                        12:03:08 | ALERT | ID-12 | sudden disappearance | possible occlusion
+                                        12:03:08 | frame 2520: 2 detections
+                                                            12:03:08 |   1. car w=40 h=38 conf=0.53
+                                    12:03:08 |   2. car w=36 h=159 conf=0.38
+                                        12:03:08 | humans: frame=2520 in_frame=0 total=59 avg_5s=0.79
+                                        12:03:08 | frame 2526: 2 detections
+                                        12:03:08 |   1. car w=52 h=41 conf=0.45
+                                        12:03:08 |   2. car w=27 h=150 conf=0.44
+                                        12:03:08 | humans: frame=2526 in_frame=0 total=59 avg_5s=0.75
+                                        12:03:09 | frame 2532: 1 detections
+                                        12:03:09 |   1. car w=42 h=37 conf=0.61
+                                        12:03:09 | humans: frame=2532 in_frame=0 total=59 avg_5s=0.65
+                                        12:03:09 | frame 2538: 1 detections
+                                         12:03:09 |   1. car w=46 h=39 conf=0.71
+                                         12:03:09 | humans: frame=2538 in_frame=0 total=59 avg_5s=0.62
+                                                            12:03:09 | ALERT | ID-09 | sudden disappearance | possible occlusion
+                                    12:03:09 | frame 2547: 2 detections
+                                        12:03:09 |   1. car w=51 h=45 conf=0.69
+                                        12:03:09 |   2. person w=20 h=60 conf=0.48 id=13 state=moving
+                                        12:03:09 | humans: frame=2547 in_frame=1 total=60 avg_5s=0.57
+                                        12:03:09 | frame 2556: 3 detections
+                                        12:03:09 |   1. car w=58 h=42 conf=0.75
+                                        12:03:09 |   2. car w=48 h=39 conf=0.42
+                                        12:03:09 |   3. person w=9 h=27 conf=0.26 id=13 state=moving
+                                        12:03:09 | humans: frame=2556 in_frame=1 total=61 avg_5s=0.52
+                                        12:03:10 | frame 2562: 4 detections
+                                         12:03:10 |   1. car w=52 h=44 conf=0.72
+                                         12:03:10 |   2. car w=22 h=15 conf=0.46
+                                                            12:03:10 |   3. car w=55 h=41 conf=0.23
+                                   12:03:10 |   4. person w=9 h=24 conf=0.22 id=13 state=moving
+                                        12:03:10 | humans: frame=2562 in_frame=1 total=62 avg_5s=0.55
+                                        12:03:10 | frame 2568: 4 detections
+                                        12:03:10 |   1. car w=54 h=45 conf=0.70
+                                        12:03:10 |   2. car w=22 h=17 conf=0.39
+                                        12:03:10 |   3. car w=26 h=16 conf=0.30
+                                        12:03:10 |   4. car w=16 h=46 conf=0.24
+                                        12:03:10 | humans: frame=2568 in_frame=0 total=62 avg_5s=0.45
+                                                            12:03:10 | frame 2574: 2 detections
+                                   12:03:10 |   1. car w=56 h=47 conf=0.73
+                                        12:03:10 |   2. car w=35 h=18 conf=0.20
+                                        12:03:10 | humans: frame=2574 in_frame=0 total=62 avg_5s=0.41
+                                        12:03:10 | frame 2580: 2 detections
+                                        12:03:10 |   1. car w=58 h=52 conf=0.76
+                                        12:03:10 |   2. car w=38 h=20 conf=0.34
+                                        12:03:10 | humans: frame=2580 in_frame=0 total=62 avg_5s=0.36
+                                        12:03:11 | ALERT | ID-16 | sudden appearance | possible occlusion
+                                        12:03:11 | frame 2589: 4 detections
+                                                            12:03:11 |   1. car w=62 h=54 conf=0.75
+                                   12:03:11 |   2. car w=44 h=21 conf=0.40
+                                        12:03:11 |   3. car w=25 h=20 conf=0.27
+                                        12:03:11 |   4. person w=14 h=39 conf=0.24
+                                        12:03:11 | humans: frame=2589 in_frame=1 total=63 avg_5s=0.36
+                                        12:03:11 | frame 2595: 3 detections
+                                        12:03:11 |   1. car w=65 h=55 conf=0.80
+                                                            12:03:11 |   2. person w=14 h=46 conf=0.69 id=16 state=moving
+                                   12:03:11 |   3. car w=26 h=18 conf=0.32
+                                        12:03:11 | humans: frame=2595 in_frame=1 total=64 avg_5s=0.41
+                                        12:03:11 | frame 2601: 4 detections
+                                        12:03:11 |   1. car w=69 h=60 conf=0.80
+                                        12:03:11 |   2. person w=14 h=42 conf=0.48 id=16 state=moving
+                                        12:03:11 |   3. car w=28 h=17 conf=0.43
+                                        12:03:11 |   4. car w=19 h=12 conf=0.27
+                                        12:03:11 | humans: frame=2601 in_frame=1 total=65 avg_5s=0.45
+                                        12:03:11 | frame 2610: 1 detections
+                                                            12:03:11 |   1. car w=77 h=66 conf=0.83
+                                   12:03:11 | humans: frame=2610 in_frame=0 total=65 avg_5s=0.41
+                                        12:03:12 | frame 2619: 1 detections
+                                        12:03:12 |   1. car w=83 h=70 conf=0.83
+                                        12:03:12 | humans: frame=2619 in_frame=0 total=65 avg_5s=0.36
+                                        12:03:12 | frame 2625: 4 detections
+                                        12:03:12 |   1. car w=88 h=76 conf=0.84
+                                                            12:03:12 |   2. person w=17 h=52 conf=0.43 id=16 state=moving
+                                    12:03:12 |   3. car w=11 h=13 conf=0.30
+                                        12:03:12 |   4. car w=26 h=14 conf=0.20
+                                        12:03:12 | humans: frame=2625 in_frame=1 total=66 avg_5s=0.36
+                                        12:03:12 | frame 2631: 3 detections
+                                        12:03:12 |   1. car w=95 h=83 conf=0.86
+                                        12:03:12 |   2. person w=19 h=52 conf=0.68 id=16 state=moving
+                                          12:03:12 |   3. car w=27 h=14 conf=0.24
+                                        12:03:12 | humans: frame=2631 in_frame=1 total=67 avg_5s=0.36
+                                        12:03:12 | frame 2637: 3 detections
+                                        12:03:12 |   1. car w=105 h=87 conf=0.90
+                                         12:03:12 |   2. person w=19 h=58 conf=0.46 id=16 state=moving
+                                                            12:03:12 |   3. person w=14 h=35 conf=0.21 id=13 state=moving
+                                                                  12:03:12 | humans: frame=2637 in_frame=2 total=69 avg_5s=0.45
+                                    12:03:12 | ALERT | ID-17 | sudden appearance | possible occlusion
+                                        12:03:12 | frame 2646: 4 detections
+                                        12:03:13 |   1. car w=118 h=99 conf=0.89
+                                        12:03:13 |   2. person w=21 h=61 conf=0.68 id=16 state=moving
+                                        12:03:13 |   3. person w=16 h=36 conf=0.50 id=13 state=moving
+                                        12:03:13 |   4. person w=13 h=38 conf=0.26
+                                        12:03:13 | humans: frame=2646 in_frame=3 total=72 avg_5s=0.59
+                                        12:03:13 | frame 2655: 4 detections
+                                        12:03:13 |   1. car w=133 h=109 conf=0.90
+                                        12:03:13 |   2. person w=23 h=68 conf=0.75 id=16 state=moving
+                                           12:03:13 |   3. person w=15 h=39 conf=0.39 id=13 state=moving
+                                         12:03:13 |   4. person w=15 h=39 conf=0.38 id=17 state=moving
+                                            12:03:13 | humans: frame=2655 in_frame=3 total=75 avg_5s=0.73
+                                                            12:03:13 | ALERT | ID-18 | sudden appearance | possible occlusion
+                                    12:03:13 | frame 2661: 5 detections
+                                        12:03:13 |   1. car w=144 h=119 conf=0.90
+                                        12:03:13 |   2. person w=27 h=70 conf=0.73 id=16 state=moving
+                                        12:03:13 |   3. person w=15 h=39 conf=0.28
+                                        12:03:13 |   4. person w=14 h=39 conf=0.23 id=17 state=moving
+                                        12:03:13 |   5. person w=14 h=33 conf=0.21 id=13 state=moving
+                                        12:03:13 | humans: frame=2661 in_frame=4 total=79 avg_5s=0.91
+                                          12:03:13 | frame 2667: 4 detections
+                                        12:03:13 |   1. car w=156 h=130 conf=0.90
+                                        12:03:13 |   2. person w=27 h=74 conf=0.70 id=16 state=moving
+                                         12:03:13 |   3. person w=14 h=38 conf=0.40 id=13 state=moving
+                                         12:03:13 |   4. person w=9 h=18 conf=0.21
+                                                            12:03:13 | humans: frame=2667 in_frame=3 total=82 avg_5s=1.05
+                                   12:03:13 | frame 2676: 4 detections
+                                        12:03:13 |   1. car w=175 h=154 conf=0.90
+                                        12:03:13 |   2. person w=26 h=82 conf=0.66 id=16 state=moving
+                                        12:03:13 |   3. person w=15 h=50 conf=0.27 id=19 state=moving
+                                        12:03:13 |   4. person w=15 h=37 conf=0.25 id=13 state=moving
+                                        12:03:13 | humans: frame=2676 in_frame=3 total=85 avg_5s=1.24
+                                        12:03:14 | ALERT | ID-20 | sudden appearance | possible occlusion
+                                                            12:03:14 | frame 2682: 5 detections
+                                                                  12:03:14 |   1. car w=186 h=167 conf=0.91
+                                    12:03:14 |   2. person w=29 h=81 conf=0.74 id=16 state=moving
+                                        12:03:14 |   3. person w=14 h=35 conf=0.38 id=13 state=moving
+                                           12:03:14 |   4. person w=8 h=18 conf=0.28 id=19 state=moving
+                                        12:03:14 |   5. person w=25 h=62 conf=0.20
+                                        12:03:14 | humans: frame=2682 in_frame=4 total=89 avg_5s=1.43
+                                          12:03:14 | frame 2688: 3 detections
+                                                             12:03:14 |   1. car w=194 h=175 conf=0.89
+                                        12:03:14 |   2. person w=31 h=82 conf=0.77 id=16 state=moving
+                                        12:03:14 |   3. person w=13 h=37 conf=0.39 id=13 state=moving
+                                        12:03:14 | humans: frame=2688 in_frame=2 total=91 avg_5s=1.45
+                                         12:03:14 | frame 2694: 4 detections
+                                         12:03:14 |   1. car w=202 h=183 conf=0.90
+                                                            12:03:14 |   2. person w=37 h=81 conf=0.79 id=16 state=moving
+                                   12:03:14 |   3. person w=20 h=67 conf=0.64 id=19 state=moving
+                                        12:03:14 |   4. person w=14 h=37 conf=0.38 id=13 state=moving
+                                        12:03:14 | humans: frame=2694 in_frame=3 total=94 avg_5s=1.59
+                                        12:03:14 | frame 2703: 3 detections
+                                        12:03:14 |   1. car w=209 h=182 conf=0.92
+                                        12:03:14 |   2. person w=33 h=85 conf=0.76 id=16 state=moving
+                                        12:03:14 |   3. person w=14 h=30 conf=0.32 id=19 state=moving
+                                        12:03:14 | humans: frame=2703 in_frame=2 total=96 avg_5s=1.64
+                                        12:03:15 | frame 2709: 3 detections
+                                        12:03:15 |   1. car w=211 h=188 conf=0.94
+                                                            12:03:15 |   2. person w=28 h=87 conf=0.77 id=16 state=moving
+                                                                  12:03:15 |   3. person w=17 h=38 conf=0.27 id=13 state=moving
+                                     12:03:15 | humans: frame=2709 in_frame=2 total=98 avg_5s=1.68
+                                        12:03:15 | frame 2718: 3 detections
+                                                             12:03:15 |   1. car w=212 h=187 conf=0.92
+                                                             12:03:15 |   2. person w=46 h=83 conf=0.71 id=16 state=moving
+                                        12:03:15 |   3. person w=17 h=44 conf=0.37 id=13 state=moving
+                                        12:03:15 | humans: frame=2718 in_frame=2 total=100 avg_5s=1.81
+                                          12:03:15 | frame 2727: 5 detections
+                                        12:03:15 |   1. car w=212 h=186 conf=0.90
+                                        12:03:15 |   2. person w=29 h=86 conf=0.45 id=19 state=moving
+                                          12:03:15 |   3. person w=16 h=36 conf=0.27 id=13 state=moving
+                                         12:03:15 |   4. person w=9 h=27 conf=0.21 id=20 state=moving
+                                         12:03:15 |   5. person w=7 h=22 conf=0.21 id=16 state=moving
+                                         12:03:15 | humans: frame=2727 in_frame=4 total=104 avg_5s=2.00
+                                         12:03:15 | frame 2736: 4 detections
+                                         12:03:15 |   1. car w=213 h=188 conf=0.94
+                                               12:03:15 |   2. person w=8 h=22 conf=0.31 id=16 state=moving
+                                         12:03:15 |   3. person w=8 h=20 conf=0.23 id=19 state=moving
+                                                             12:03:15 |   4. person w=15 h=29 conf=0.22 id=20 state=moving
+                                     12:03:15 | humans: frame=2736 in_frame=3 total=107 avg_5s=2.14
+                                        12:03:16 | frame 2742: 2 detections
+                                                             12:03:16 |   1. car w=213 h=188 conf=0.94
+                                                             12:03:16 |   2. person w=8 h=22 conf=0.23 id=16 state=moving
+                                        12:03:16 | humans: frame=2742 in_frame=1 total=108 avg_5s=2.14
+                                        12:03:16 | frame 2748: 1 detections
+                                                            12:03:16 |   1. car w=213 h=188 conf=0.94
+                                        12:03:16 | humans: frame=2748 in_frame=0 total=108 avg_5s=2.10
+                                        12:03:16 | frame 2754: 3 detections
+                                        12:03:16 |   1. car w=213 h=188 conf=0.94
+                                         12:03:16 |   2. person w=15 h=28 conf=0.23 id=19 state=moving
+                                         12:03:16 |   3. person w=8 h=22 conf=0.22 id=16 state=moving
+                                         12:03:16 | humans: frame=2754 in_frame=2 total=110 avg_5s=2.14
+                                         12:03:16 | frame 2763: 1 detections
+                                           12:03:16 |   1. car w=212 h=186 conf=0.93
+                                         12:03:16 | humans: frame=2763 in_frame=0 total=110 avg_5s=2.14
+                                                             12:03:17 | ALERT | ID-18 | sudden disappearance | possible occlusion
+                                     12:03:17 | frame 2769: 2 detections
+                                        12:03:17 |   1. car w=212 h=185 conf=0.94
+                                        12:03:17 |   2. person w=16 h=35 conf=0.27 id=16 state=moving
+                                        12:03:17 | humans: frame=2769 in_frame=1 total=111 avg_5s=2.19
+                                        12:03:17 | ALERT | ID-17 | sudden disappearance | possible occlusion
+                                        12:03:17 | frame 2778: 1 detections
+                                        12:03:17 |   1. car w=213 h=187 conf=0.94
+                                        12:03:17 | humans: frame=2778 in_frame=0 total=111 avg_5s=2.14
+                                        12:03:17 | frame 2784: 1 detections
+                                        12:03:17 |   1. car w=212 h=185 conf=0.93
+                                         12:03:17 | humans: frame=2784 in_frame=0 total=111 avg_5s=2.10
+                                               12:03:17 | frame 2793: 2 detections
+                                                             12:03:17 |   1. car w=212 h=186 conf=0.94
+                                    12:03:17 |   2. person w=11 h=34 conf=0.41 id=16 state=standing
+                                        12:03:17 | humans: frame=2793 in_frame=1 total=112 avg_5s=2.05
+                                                             12:03:17 | frame 2799: 1 detections
+                                          12:03:17 |   1. car w=213 h=184 conf=0.86
+                                        12:03:17 | humans: frame=2799 in_frame=0 total=112 avg_5s=1.90
+                                              12:03:18 | ALERT | ID-13 | abnormal thermal spike | possible fire proximity
+                                                             12:03:18 | frame 2805: 4 detections
+                                        12:03:18 |   1. car w=213 h=187 conf=0.95
+                                        12:03:18 |   2. person w=18 h=33 conf=0.33 id=16 state=moving
+                                        12:03:18 |   3. person w=12 h=33 conf=0.28 id=19 state=moving
+                                                              12:03:18 |   4. person w=17 h=50 conf=0.27 id=13 state=moving
+                                    12:03:18 | humans: frame=2805 in_frame=3 total=115 avg_5s=1.90
+                                        12:03:18 | frame 2817: 1 detections
+                                        12:03:19 |   1. car w=213 h=187 conf=0.96
+                                        12:03:19 | humans: frame=2817 in_frame=0 total=115 avg_5s=1.58
+                                              12:03:19 | frame 2835: 3 detections
+                                        12:03:19 |   1. car w=213 h=187 conf=0.95
+                                        12:03:19 |   2. person w=15 h=32 conf=0.37 id=16 state=moving
+                                                              12:03:19 |   3. person w=15 h=87 conf=0.20 id=13 state=moving
+                                    12:03:19 | humans: frame=2835 in_frame=2 total=117 avg_5s=1.35
+                                        12:03:19 | frame 2853: 2 detections
+                                                             12:03:19 |   1. car w=213 h=185 conf=0.94
+                                        12:03:19 |   2. person w=8 h=19 conf=0.20 id=16 state=moving
+                                        12:03:19 | humans: frame=2853 in_frame=1 total=118 avg_5s=1.29
+                                        12:03:20 | ALERT | ID-21 | sudden appearance | possible occlusion
+                                                              12:03:20 | ALERT | ID-22 | sudden appearance | possible occlusion
+                                                                            12:03:20 | frame 2862: 5 detections
+                                    12:03:20 |   1. car w=213 h=185 conf=0.95
+                                        12:03:20 |   2. person w=18 h=45 conf=0.54 id=19 state=moving
+                                        12:03:20 |   3. person w=8 h=19 conf=0.23
+                                        12:03:20 |   4. person w=9 h=23 conf=0.20
+                                        12:03:20 |   5. person w=7 h=19 conf=0.20 id=16 state=moving
+                                        12:03:20 | humans: frame=2862 in_frame=4 total=122 avg_5s=1.41
